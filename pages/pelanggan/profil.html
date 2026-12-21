@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil & Alamat - Toko Olahraga</title>
+
+    <!-- FR-03: Menampilkan dan memperbarui profil pengguna. -->
+    <!-- FR-10: Mendukung pemilihan alamat pengiriman. -->
+    <!-- EKSTENSI (tidak di SRS): CRUD alamat dari halaman profil
+         dan fitur ganti password. -->
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/profil.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <main class="account-page">
+
+        <div class="account-heading">
+            <div>
+                <p class="breadcrumb">Beranda / My Account</p>
+                <h1>My Account</h1>
+            </div>
+        </div>
+
+        <div class="account-layout">
+
+            <aside class="account-sidebar">
+                <h3>MY ACCOUNT</h3>
+
+                <nav class="account-menu">
+                    <a href="profil.html?tab=profil"
+                       class="account-menu-link active"
+                       data-tab-link="profil">
+                        <span>●</span> Profil & Alamat
+                    </a>
+
+                    <a href="riwayat-pesanan.html"
+                       class="account-menu-link">
+                        <span>○</span> Pesanan Saya
+                    </a>
+
+                    <a href="favorit.html"
+                       class="account-menu-link">
+                        <span>○</span> Favorit
+                    </a>
+
+                    <a href="retur-aduan.html"
+                       class="account-menu-link">
+                        <span>○</span> Retur & Aduan
+                    </a>
+
+                    <a href="../../index.html"
+                       class="account-menu-link signout-link"
+                       id="signOut">
+                        <span>○</span> Sign Out
+                    </a>
+                </nav>
+            </aside>
+
+            <div class="account-content">
+
+                <div class="profile-tabs">
+                    <a href="?tab=profil" data-tab="profil">
+                        My Profile
+                    </a>
+
+                    <a href="?tab=alamat" data-tab="alamat">
+                        Alamat Pengiriman
+                    </a>
+                </div>
+
+                <div class="profile-grid">
+
+                    <!-- BAGIAN PROFIL -->
+                    <section class="profile-section" id="profileSection">
+
+                        <h2>MY PROFILE</h2>
+                        <p class="section-description">
+                            Kelola informasi akun Anda.
+                        </p>
+
+                        <form id="profileForm">
+
+                            <div class="form-group">
+                                <label for="nama">Full Name</label>
+                                <input type="text" id="nama" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" disabled>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="no_hp">Phone</label>
+                                <input type="tel" id="no_hp" required>
+                            </div>
+
+                            <div class="profile-actions">
+                                <button type="submit" class="btn-primary">
+                                    SAVE CHANGES
+                                </button>
+
+                                <button type="button"
+                                        class="btn-outline"
+                                        id="showPasswordForm">
+                                    GANTI PASSWORD
+                                </button>
+                            </div>
+
+                        </form>
+
+                        <!-- EKSTENSI: Ganti password -->
+                        <form id="passwordForm" class="password-form hidden">
+
+                            <h3>Ganti Password</h3>
+
+                            <div class="form-group">
+                                <label for="oldPassword">Password Lama</label>
+                                <input type="password" id="oldPassword" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="newPassword">Password Baru</label>
+                                <input type="password" id="newPassword"
+                                       minlength="6" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="confirmPassword">
+                                    Konfirmasi Password
+                                </label>
+                                <input type="password" id="confirmPassword"
+                                       minlength="6" required>
+                            </div>
+
+                            <div class="profile-actions">
+                                <button type="submit" class="btn-primary">
+                                    SIMPAN PASSWORD
+                                </button>
+
+                                <button type="button"
+                                        class="btn-outline"
+                                        id="cancelPasswordForm">
+                                    BATAL
+                                </button>
+                            </div>
+                        </form>
+
+                    </section>
+
+                    <!-- BAGIAN ALAMAT -->
+                    <section class="address-section" id="addressSection">
+
+                        <div class="section-title-row">
+                            <div>
+                                <h2>ALAMAT PENGIRIMAN</h2>
+                                <p class="section-description">
+                                    Kelola alamat pengiriman Anda.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div id="addressList" class="address-list"></div>
+
+                        <button type="button"
+                                class="btn-add-address"
+                                id="addAddress">
+                            + TAMBAH ALAMAT
+                        </button>
+
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FORM ALAMAT -->
+    <div class="modal-overlay hidden" id="addressModal">
+        <div class="address-modal">
+
+            <div class="modal-heading">
+                <h2 id="addressModalTitle">Tambah Alamat</h2>
+
+                <button type="button"
+                        class="modal-close"
+                        id="closeAddressModal">
+                    ×
+                </button>
+            </div>
+
+            <form id="addressForm">
+
+                <input type="hidden" id="addressId">
+
+                <div class="form-group">
+                    <label for="labelAlamat">Label Alamat</label>
+                    <select id="labelAlamat" required>
+                        <option value="">Pilih label</option>
+                        <option value="Rumah">Rumah</option>
+                        <option value="Kantor">Kantor</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="namaPenerima">Nama Penerima</label>
+                    <input type="text" id="namaPenerima" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teleponPenerima">Nomor Telepon</label>
+                    <input type="tel" id="teleponPenerima" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alamatLengkap">Alamat Lengkap</label>
+                    <textarea id="alamatLengkap" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="kota">Kota</label>
+                    <input type="text" id="kota" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="provinsi">Provinsi</label>
+                    <input type="text" id="provinsi" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="kodePos">Kode Pos</label>
+                    <input type="text" id="kodePos" required>
+                </div>
+
+                <label class="primary-checkbox">
+                    <input type="checkbox" id="alamatUtama">
+                    Jadikan alamat utama
+                </label>
+
+                <button type="submit" class="btn-primary modal-submit">
+                    SIMPAN ALAMAT
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <div id="toast" class="profile-toast"></div>
+
+    <div id="footer"></div>
+
+    <!-- DATA DAN UTILITAS PROYEK -->
+    <script src="../../data/user.js"></script>
+    <script src="../../data/kategori.js"></script>
+    <script src="../../data/produk.js"></script>
+
+    <script src="../../js/config.js"></script>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/components.js"></script>
+
+    <!-- STORE DAN LOGIKA HALAMAN -->
+    <script src="../../js/store.js"></script>
+    <script src="../../js/profil.js"></script>
+
+</body>
+</html>

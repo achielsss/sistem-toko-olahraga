@@ -1,0 +1,185 @@
+<!--
+    Halaman: Input Promo
+    Role: Admin Online
+    Referensi: UI/UX PDF halaman 17
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Promo - Toko Olahraga</title>
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-promo.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h2>OLAHRAGA</h2>
+            <p>ADMIN ONLINE</p>
+        </div>
+
+        <nav class="sidebar-menu">
+            <a href="pesanan.html">Pesanan Masuk</a>
+            <a href="retur-aduan.html">Retur & Aduan</a>
+            <a href="promo.html" class="active">Input Promo</a>
+            <a href="stok.html">Stok Realtime</a>
+        </nav>
+
+        <button type="button" id="logoutBtn" class="logout-btn">
+            Keluar
+        </button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Input Promo</h1>
+
+            <div class="admin-info">
+                <div class="admin-avatar">A</div>
+                <span id="adminName">Nama User • Admin Online</span>
+            </div>
+        </header>
+
+        <div class="promo-layout">
+
+            <!-- FORM PROMO BARU -->
+            <section class="promo-form-section">
+
+                <h2>PROMO BARU</h2>
+
+                <form id="promoForm">
+
+                    <div class="form-group">
+                        <label for="namaPromo">Nama promo</label>
+                        <input
+                            type="text"
+                            id="namaPromo"
+                            placeholder="Nama promo"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="targetPromo">Produk / kategori</label>
+                        <select id="targetPromo" required>
+                            <option value="">Pilih produk atau kategori</option>
+                            <optgroup label="Kategori">
+                                <option value="Sepatu">Sepatu</option>
+                                <option value="Pakaian">Pakaian</option>
+                                <option value="Alat Fitness">Alat Fitness</option>
+                                <option value="Sepeda">Sepeda</option>
+                                <option value="Raket & Bola">Raket & Bola</option>
+                            </optgroup>
+                            <optgroup label="Produk">
+                                <option value="Running Shoes">Running Shoes</option>
+                                <option value="Training Tee">Training Tee</option>
+                                <option value="Badminton Racket">Badminton Racket</option>
+                                <option value="Road Bike">Road Bike</option>
+                                <option value="Soccer Ball Size 5">Soccer Ball Size 5</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="diskon">Diskon (%)</label>
+                            <input
+                                type="number"
+                                id="diskon"
+                                min="1"
+                                max="100"
+                                placeholder="10"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="berlakuUntuk">Berlaku untuk</label>
+                            <select id="berlakuUntuk" required>
+                                <option value="Online">Online</option>
+                                <option value="Offline">Offline</option>
+                                <option value="Keduanya" selected>Keduanya</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tanggalMulai">Tanggal mulai</label>
+                            <input
+                                type="date"
+                                id="tanggalMulai"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tanggalSelesai">Tanggal selesai</label>
+                            <input
+                                type="date"
+                                id="tanggalSelesai"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <button type="submit" class="save-btn">
+                        SIMPAN PROMO
+                    </button>
+
+                </form>
+            </section>
+
+            <!-- DAFTAR PROMO AKTIF -->
+            <section class="promo-active-section">
+
+                <h2>PROMO AKTIF</h2>
+
+                <div class="promo-table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Promo</th>
+                                <th>Diskon</th>
+                                <th>Sampai</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="promoTableBody">
+                            <tr>
+                                <td colspan="3" class="empty-row">
+                                    Belum ada promo aktif.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="../../data/user.js"></script>
+<script src="../../data/kategori.js"></script>
+<script src="../../data/produk.js"></script>
+
+<script src="../../js/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script src="../../js/auth.js"></script>
+<script src="../../js/admin-promo.js"></script>
+
+</body>
+</html>

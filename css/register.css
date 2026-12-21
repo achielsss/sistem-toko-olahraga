@@ -1,0 +1,266 @@
+
+/* REGISTER PAGE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f2;
+    color: #111;
+    min-height: 100vh;
+}
+
+/* CONTAINER UTAMA */
+
+.register-container {
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    height: calc(100vh - 40px);
+    min-height: 650px;
+    margin: 20px auto;
+    padding: 20px 35px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+.register-header {
+    padding: 5px 0 15px;
+    border-bottom: 1px solid #eee;
+    flex-shrink: 0;
+}
+
+.register-header a {
+    color: #111;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* CONTENT */
+
+.register-content {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 20px 5px;
+}
+
+/* VISUAL KIRI */
+
+.register-visual {
+    height: 100%;
+    max-height: 520px;
+    min-height: 0;
+    display: flex;
+    align-items: flex-end;
+    padding: 35px;
+    border-radius: 15px;
+    background:
+        linear-gradient(0deg, rgba(0,0,0,.8), transparent),
+        linear-gradient(135deg, #444, #111);
+    color: #fff;
+}
+
+.visual-overlay h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.visual-overlay p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* FORM KANAN */
+
+.register-form-container {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+.register-form-container h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.register-subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #777;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    padding: 0 13px;
+    border: 1px solid transparent;
+    outline: none;
+    background: #f5f5f2;
+    font-size: 13px;
+}
+
+.form-group input:focus {
+    border-color: #f36b2b;
+}
+
+/* BUTTON */
+
+.register-button {
+    width: 100%;
+    height: 46px;
+    margin-top: 3px;
+    border: none;
+    background: #111;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.register-button:hover {
+    background: #f36b2b;
+}
+
+/* SIGN IN */
+
+.signin-link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.signin-link a {
+    margin-left: 5px;
+    color: #111;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* MESSAGE */
+
+.register-message {
+    margin-top: 12px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.register-message.error {
+    color: #d93025;
+}
+
+.register-message.success {
+    color: #39865d;
+}
+
+/* LAPTOP DENGAN LAYAR PENDEK */
+
+@media (max-height: 750px) and (min-width: 769px) {
+    .register-container {
+        min-height: 0;
+        height: calc(100vh - 24px);
+        margin: 12px auto;
+        padding: 12px 30px;
+    }
+
+    .register-content {
+        gap: 40px;
+        padding: 12px 5px;
+    }
+
+    .register-visual {
+        max-height: 440px;
+        padding: 25px;
+    }
+
+    .visual-overlay h2 {
+        font-size: 29px;
+    }
+
+    .register-form-container h1 {
+        font-size: 26px;
+    }
+
+    .register-subtitle {
+        margin-bottom: 14px;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    .form-group input {
+        height: 38px;
+    }
+
+    .register-button {
+        height: 42px;
+    }
+
+    .signin-link {
+        margin-top: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    body {
+        min-height: 100vh;
+    }
+
+    .register-container {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .register-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 25px 0;
+    }
+
+    .register-visual {
+        min-height: 180px;
+        height: 180px;
+    }
+
+    .visual-overlay h2 {
+        font-size: 25px;
+    }
+
+    .register-form-container h1 {
+        font-size: 25px;
+    }
+}

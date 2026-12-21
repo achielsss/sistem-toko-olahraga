@@ -1,0 +1,440 @@
+
+/* ========================================
+   ADMIN/PEMILIK - KATEGORI & PRODUK
+   NAVIGASI MENGIKUTI DASHBOARD
+======================================== */
+
+/* LAYOUT */
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f5f5;
+}
+
+/* ========================================
+   SIDEBAR - SAMA DENGAN DASHBOARD
+======================================== */
+
+.sidebar {
+    width: 245px;
+    background: #171717;
+    color: #fff;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+}
+
+.sidebar-role {
+    color: #ff7900;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.menu-link {
+    color: #ddd;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #ff7900;
+    color: #fff;
+}
+
+.logout-btn {
+    margin-top: auto;
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #333;
+}
+
+/* ========================================
+   MAIN CONTENT & TOPBAR
+======================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    background: #fff;
+    min-height: 85px;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.topbar h1 {
+    font-size: 24px;
+    color: #222;
+}
+
+.user-info {
+    font-size: 13px;
+    color: #666;
+}
+
+.user-info span:first-child {
+    color: #222;
+    font-weight: 600;
+}
+
+/* ========================================
+   CONTENT AREA
+======================================== */
+
+.content-area {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+    padding: 30px 35px 35px;
+}
+
+/* ========================================
+   CATEGORY PANEL
+======================================== */
+
+.category-panel {
+    background: #f3f3f3;
+    padding: 20px 15px;
+    border-radius: 7px;
+    min-height: 495px;
+}
+
+.category-panel h2 {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    font-size: 12px;
+}
+
+.category-name {
+    overflow-wrap: anywhere;
+}
+
+.category-actions {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.category-actions button {
+    border: none;
+    background: none;
+    color: #e66b22;
+    font-size: 10px;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.category-actions button:hover {
+    text-decoration: underline;
+}
+
+.category-add-btn {
+    width: 100%;
+    margin-top: 28px;
+    padding: 12px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.category-add-btn:hover {
+    background: #ff7900;
+}
+
+/* ========================================
+   PRODUCT TABLE
+======================================== */
+
+.product-panel {
+    min-width: 0;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.product-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.product-table th {
+    background: #111;
+    color: #fff;
+    padding: 11px 8px;
+    text-align: left;
+}
+
+.product-table td {
+    padding: 10px 8px;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.product-table tbody tr:nth-child(even) {
+    background: #f1f1f1;
+}
+
+.product-table tbody tr:hover {
+    background: #fff2e8;
+}
+
+.product-actions {
+    white-space: nowrap;
+}
+
+.product-actions button {
+    border: none;
+    background: none;
+    font-size: 11px;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.product-actions button:hover {
+    color: #ff7900;
+    text-decoration: underline;
+}
+
+.empty-row {
+    text-align: center;
+    padding: 25px !important;
+}
+
+/* ========================================
+   PRODUCT FORM
+======================================== */
+
+.product-form-section {
+    margin-top: 42px;
+}
+
+.product-form-section h2 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 11px;
+    color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    background: #f2f2f2;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    outline: none;
+    font-size: 12px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ff7900;
+}
+
+.form-group input[type="file"] {
+    background: #f2f2f2;
+    padding: 8px;
+    font-size: 10px;
+}
+
+.form-group small {
+    font-size: 10px;
+    color: #777;
+}
+
+.description-group {
+    margin-top: 20px;
+}
+
+.description-group textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.save-product-btn,
+.cancel-btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.save-product-btn {
+    background: #111;
+    color: #fff;
+    min-width: 190px;
+}
+
+.save-product-btn:hover {
+    background: #ff7900;
+}
+
+.cancel-btn {
+    background: #eee;
+    color: #333;
+    display: none;
+}
+
+.cancel-btn.show {
+    display: block;
+}
+
+/* ========================================
+   TOAST
+======================================== */
+
+.toast {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #222;
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 6px;
+    z-index: 2000;
+    font-size: 13px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+    .content-area {
+        grid-template-columns: 190px minmax(0, 1fr);
+        padding: 25px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .logout-btn {
+        margin-top: 20px;
+    }
+
+    .topbar {
+        padding: 18px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .content-area {
+        grid-template-columns: 1fr;
+        padding: 20px 15px;
+    }
+
+    .category-panel {
+        min-height: auto;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,111 @@
+.shop-main {
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.shop-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+}
+
+.filter-sidebar {
+    background: var(--color-soft);
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    min-height: 400px;
+}
+
+.filter-sidebar h2 {
+    font-size: var(--font-sm);
+    margin-bottom: 15px;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 13px;
+    font-size: var(--font-sm);
+    cursor: pointer;
+}
+
+.filter-option input {
+    accent-color: var(--color-orange);
+}
+
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: var(--font-sm);
+}
+
+.sort-select {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    background: white;
+    border-radius: var(--radius-sm);
+}
+
+.shop-content .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 28px;
+}
+
+.shop-content .product-image {
+    height: 190px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.pagination button {
+    background: transparent;
+    border: none;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+.pagination button.active {
+    color: var(--color-orange);
+}
+
+@media (max-width: 850px) {
+    .shop-layout {
+        grid-template-columns: 180px 1fr;
+    }
+
+    .shop-content .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-sidebar {
+        min-height: auto;
+    }
+
+    .shop-content .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-content .product-image {
+        height: 145px;
+    }
+
+    .shop-toolbar {
+        align-items: flex-start;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}

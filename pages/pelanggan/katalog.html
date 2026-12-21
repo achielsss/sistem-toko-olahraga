@@ -1,0 +1,73 @@
+<!-- Memenuhi FR-07 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop - Olahraga</title>
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/katalog.css">
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+    <main class="container shop-main">
+
+        <h1 class="page-title">SHOP</h1>
+
+        <div class="shop-layout">
+
+            <aside class="filter-sidebar">
+
+                <h2>CATEGORIES</h2>
+
+                <div id="categoryFilters"></div>
+
+            </aside>
+
+            <section class="shop-content">
+
+                <div class="shop-toolbar">
+
+                    <p id="productCount"></p>
+
+                    <select id="sortProducts" class="sort-select"
+                            aria-label="Sort products">
+                        <option value="default">Default</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="pagination" id="pagination"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <div id="footer"></div>
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="../../data/user.js"></script>
+    <script src="../../data/kategori.js"></script>
+    <script src="../../data/produk.js"></script>
+
+    <script src="../../js/config.js"></script>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/components.js"></script>
+    <script src="../../js/katalog.js"></script>
+
+</body>
+</html>

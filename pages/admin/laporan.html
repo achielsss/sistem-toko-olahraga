@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan - Admin/Pemilik</title>
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-laporan.css">
+    <link rel="stylesheet" href="../../css/admin-layout.css">
+</head>
+<body>
+
+    <!-- FR-23: Admin/Pemilik melihat laporan penjualan, retur, mutasi stok, dan keuangan -->
+
+    <div class="admin-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">OLAHRAGA</div>
+            <div class="sidebar-role">ADMIN/PEMILIK</div>
+
+            <nav class="sidebar-menu">
+                <a href="dasbor.html" class="menu-link">Dashboard</a>
+                <a href="user.html" class="menu-link">Kelola User</a>
+                <a href="kategori-produk.html" class="menu-link">Kategori & Produk</a>
+                <a href="laporan.html" class="menu-link active">Laporan</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">Keluar</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>Laporan</h1>
+
+                <div class="user-info">
+                    <span id="adminName">Admin</span>
+                    <span>• Admin/Pemilik</span>
+                </div>
+            </header>
+
+            <section class="report-content">
+
+                <!-- TAB LAPORAN -->
+                <div class="report-tabs">
+                    <button class="report-tab active" data-tab="penjualan">
+                        Penjualan
+                    </button>
+
+                    <button class="report-tab" data-tab="retur">
+                        Retur
+                    </button>
+
+                    <button class="report-tab" data-tab="mutasi">
+                        Mutasi Stok
+                    </button>
+
+                    <button class="report-tab" data-tab="keuangan">
+                        Keuangan
+                    </button>
+                </div>
+
+                <!-- FILTER TANGGAL -->
+                <div class="filter-area">
+
+                    <div class="date-field">
+                        <label for="dateFrom">Dari</label>
+                        <input type="date" id="dateFrom">
+                    </div>
+
+                    <div class="date-field">
+                        <label for="dateTo">Sampai</label>
+                        <input type="date" id="dateTo">
+                    </div>
+
+                    <button id="showReportBtn" class="show-btn">
+                        TAMPILKAN
+                    </button>
+
+                    <button id="exportPdfBtn" class="export-btn">
+                        EXPORT PDF
+                    </button>
+
+                    <button id="exportExcelBtn" class="export-btn">
+                        EXPORT EXCEL
+                    </button>
+
+                </div>
+
+                <!-- TABEL LAPORAN -->
+                <div class="table-wrapper">
+                    <table class="report-table">
+
+                        <thead id="reportTableHead"></thead>
+
+                        <tbody id="reportTableBody"></tbody>
+
+                    </table>
+                </div>
+
+                <!-- TOTAL -->
+                <div class="report-total">
+                    <span id="totalLabel">
+                        Total penjualan periode ini:
+                    </span>
+
+                    <strong id="totalValue">Rp0</strong>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="../../data/user.js"></script>
+    <script src="../../data/kategori.js"></script>
+    <script src="../../data/produk.js"></script>
+    <script src="../../data/transaksi.js"></script>
+
+    <script src="../../js/config.js"></script>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/components.js"></script>
+    <script src="../../js/admin-laporan.js"></script>
+
+</body>
+</html>

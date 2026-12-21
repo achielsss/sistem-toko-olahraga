@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola User</title>
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-user.css">
+    <link rel="stylesheet" href="../../css/admin-layout.css">
+</head>
+<body>
+
+    <!-- FR-04: Admin/Pemilik mengelola data user -->
+    <div class="admin-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">OLAHRAGA</div>
+            <div class="sidebar-role">ADMIN/PEMILIK</div>
+
+            <nav class="sidebar-menu">
+                <a href="dasbor.html" class="menu-link">Dashboard</a>
+                <a href="user.html" class="menu-link active">Kelola User</a>
+                <a href="kategori-produk.html" class="menu-link">Kategori & Produk</a>
+                <a href="laporan.html" class="menu-link">Laporan</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">Keluar</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>Kelola User</h1>
+                <div class="user-info">
+                    <span id="adminName">Admin</span>
+                    <span>• Admin/Pemilik</span>
+                </div>
+            </header>
+
+            <section class="user-content">
+
+                <div class="user-toolbar">
+                    <input
+                        type="text"
+                        id="searchUser"
+                        placeholder="Cari nama / username"
+                    >
+
+                    <button id="addUserBtn" class="add-btn">
+                        + TAMBAH USER
+                    </button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="user-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nama</th>
+                                <th>Username</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="userTableBody"></tbody>
+                    </table>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL TAMBAH / UBAH USER -->
+    <div id="userModal" class="modal">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2 id="modalTitle">Tambah User</h2>
+                <button type="button" id="closeModal" class="close-btn">
+                    &times;
+                </button>
+            </div>
+
+            <form id="userForm">
+
+                <input type="hidden" id="userId">
+
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="noHp">Nomor HP</label>
+                    <input type="text" id="noHp">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Isi untuk user baru atau jika ingin mengganti"
+                    >
+                    <small id="passwordHint">
+                        Password wajib diisi untuk user baru.
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <select id="role" required>
+                        <option value="">Pilih Role</option>
+                        <option value="pelanggan">Pelanggan</option>
+                        <option value="kasir">Kasir</option>
+                        <option value="admin-online">Admin Online</option>
+                        <option value="admin">Admin/Pemilik</option>
+                        <option value="gudang">Staff Gudang</option>
+                        <option value="keuangan">Pihak Keuangan</option>
+                    </select>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" id="cancelBtn" class="cancel-btn">
+                        Batal
+                    </button>
+
+                    <button type="submit" class="save-btn">
+                        SIMPAN USER
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="../../data/user.js"></script>
+    <script src="../../data/kategori.js"></script>
+    <script src="../../data/produk.js"></script>
+    <script src="../../data/transaksi.js"></script>
+
+    <script src="../../js/config.js"></script>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/components.js"></script>
+    <script src="../../js/admin-user.js"></script>
+
+</body>
+</html>

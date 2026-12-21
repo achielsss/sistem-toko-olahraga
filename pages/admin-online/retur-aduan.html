@@ -1,0 +1,140 @@
+<!--
+    Halaman: Validasi Retur & Aduan
+    Role: Admin Online
+    Referensi: UI/UX PDF halaman 16
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retur & Aduan - Toko Olahraga</title>
+
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-retur-aduan.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h2>OLAHRAGA</h2>
+            <p>ADMIN ONLINE</p>
+        </div>
+
+        <nav class="sidebar-menu">
+            <a href="pesanan.html">Pesanan Masuk</a>
+            <a href="retur-aduan.html" class="active">Retur & Aduan</a>
+            <a href="promo.html">Input Promo</a>
+            <a href="stok.html">Stok Realtime</a>
+        </nav>
+
+        <button type="button" class="logout-btn" id="logoutBtn">
+            Keluar
+        </button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Validasi Retur & Aduan</h1>
+
+            <div class="admin-info">
+                <div class="admin-avatar">A</div>
+                <span id="adminName">Nama User • Admin Online</span>
+            </div>
+        </header>
+
+        <!-- PENGAJUAN RETUR -->
+        <section class="content-section">
+            <h2>PENGAJUAN RETUR</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No. Pesanan</th>
+                            <th>Pelanggan</th>
+                            <th>Produk</th>
+                            <th>Alasan</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="returTableBody">
+                        <tr>
+                            <td colspan="6" class="empty-row">
+                                Memuat data retur...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ADUAN PELANGGAN -->
+        <section class="content-section">
+            <h2>ADUAN PELANGGAN</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pelanggan</th>
+                            <th>Produk</th>
+                            <th>Isi Aduan</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="aduanTableBody">
+                        <tr>
+                            <td colspan="5" class="empty-row">
+                                Memuat data aduan...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TANGGAPAN ADMIN -->
+        <section class="content-section response-section">
+            <h2>TANGGAPAN ADMIN</h2>
+
+            <form id="replyForm">
+
+                <input type="hidden" id="replyComplaintId">
+
+                <div class="form-group">
+                    <textarea
+                        id="replyText"
+                        placeholder="Tulis tanggapan..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    KIRIM TANGGAPAN
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="../../js/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script src="../../js/auth.js"></script>
+<script src="../../js/admin-retur-aduan.js"></script>
+
+</body>
+</html>

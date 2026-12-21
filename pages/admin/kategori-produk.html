@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategori & Produk</title>
+
+<link rel="stylesheet" href="../../css/variables.css">
+<link rel="stylesheet" href="../../css/base.css">
+<link rel="stylesheet" href="../../css/admin-kategori-produk.css">
+<link rel="stylesheet" href="../../css/admin-layout.css">
+</head>
+<body>
+
+    <!-- FR-05: Admin/Pemilik mengelola kategori produk -->
+    <!-- FR-06: Admin/Pemilik mengelola data produk -->
+
+    <div class="admin-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">OLAHRAGA</div>
+            <div class="sidebar-role">ADMIN/PEMILIK</div>
+
+            <nav class="sidebar-menu">
+                <a href="dasbor.html" class="menu-link">Dashboard</a>
+                <a href="user.html" class="menu-link">Kelola User</a>
+                <a href="kategori-produk.html" class="menu-link active">Kategori & Produk</a>
+                <a href="laporan.html" class="menu-link">Laporan</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">Keluar</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>Kategori & Produk</h1>
+                <div class="user-info">
+                    <span id="adminName">Admin</span>
+                    <span>• Admin/Pemilik</span>
+                </div>
+            </header>
+
+            <section class="content-area">
+
+                <div class="category-panel">
+                    <h2>KATEGORI</h2>
+
+                    <div id="categoryList" class="category-list"></div>
+
+                    <button id="addCategoryBtn" class="category-add-btn">
+                        + KATEGORI
+                    </button>
+                </div>
+
+                <div class="product-panel">
+
+                    <div class="table-wrapper">
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nama produk</th>
+                                    <th>Kategori</th>
+                                    <th>Harga</th>
+                                    <th>Promo</th>
+                                    <th>Stok</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="productTableBody"></tbody>
+                        </table>
+                    </div>
+
+                    <section class="product-form-section">
+                        <h2 id="formTitle">TAMBAH PRODUK BARU</h2>
+
+                        <form id="productForm">
+
+                            <input type="hidden" id="productId">
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+                                    <label for="productName">Nama produk</label>
+                                    <input
+                                        type="text"
+                                        id="productName"
+                                        placeholder="Nama"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="productCategory">Kategori</label>
+                                    <select id="productCategory" required>
+                                        <option value="">Pilih</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="productPrice">Harga</label>
+                                    <input
+                                        type="number"
+                                        id="productPrice"
+                                        min="1"
+                                        placeholder="Rp"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="productPromo">Harga promo</label>
+                                    <input
+                                        type="number"
+                                        id="productPromo"
+                                        min="0"
+                                        placeholder="Rp (opsional)"
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="productStock">Stok awal</label>
+                                    <input
+                                        type="number"
+                                        id="productStock"
+                                        min="0"
+                                        placeholder="0"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="productImage">Foto produk</label>
+                                    <input
+                                        type="file"
+                                        id="productImage"
+                                        accept="image/*"
+                                    >
+                                    <small id="imageHint"></small>
+                                </div>
+
+                            </div>
+
+                            <div class="form-group description-group">
+                                <label for="productDescription">Deskripsi</label>
+                                <textarea
+                                    id="productDescription"
+                                    rows="3"
+                                    placeholder="Deskripsi singkat"
+                                ></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button
+                                    type="button"
+                                    id="cancelEditBtn"
+                                    class="cancel-btn"
+                                >
+                                    BATAL
+                                </button>
+
+                                <button type="submit" class="save-product-btn">
+                                    SIMPAN PRODUK
+                                </button>
+                            </div>
+
+                        </form>
+                    </section>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="../../data/user.js"></script>
+    <script src="../../data/kategori.js"></script>
+    <script src="../../data/produk.js"></script>
+
+    <script src="../../js/config.js"></script>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/components.js"></script>
+    <script src="../../js/admin-kategori-produk.js"></script>
+
+</body>
+</html>

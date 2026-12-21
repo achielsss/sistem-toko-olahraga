@@ -1,0 +1,240 @@
+.home-main {
+    padding-top: 12px;
+}
+
+.hero {
+    min-height: 300px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #222222;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    color: white;
+}
+
+.hero-content {
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.hero-content p {
+    max-width: 350px;
+    font-size: var(--font-sm);
+    margin-bottom: 25px;
+}
+
+.hero-content .btn {
+    min-width: 135px;
+}
+
+.hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(120deg, #333333, #666666, #171717);
+    font-size: 55px;
+    font-weight: 800;
+    color: rgba(255,255,255,.2);
+}
+
+.sport-section {
+    padding: 10px 5px 20px;
+}
+
+.sport-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.sport-card {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    color: white;
+    font-size: var(--font-lg);
+    font-weight: 800;
+    background: #555555;
+    transition: 0.2s;
+}
+
+.sport-card:hover {
+    transform: translateY(-3px);
+    filter: brightness(.85);
+}
+
+.soccer {
+    background: linear-gradient(120deg, #455d48, #222222);
+}
+
+.fitness {
+    background: linear-gradient(120deg, #555555, #222222);
+}
+
+.badminton {
+    background: linear-gradient(120deg, #37684e, #222222);
+}
+
+.running {
+    background: linear-gradient(120deg, #795d48, #222222);
+}
+
+.new-products {
+    padding: 0 5px 20px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.view-all {
+    color: var(--color-orange);
+    font-size: var(--font-xs);
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 30px 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-visual {
+        min-height: 130px;
+        font-size: 35px;
+    }
+
+    .sport-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .sport-card {
+        min-height: 65px;
+        font-size: var(--font-sm);
+    }
+}
+
+.promo-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.promo-card {
+    padding: 22px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.promo-discount {
+    display: inline-block;
+    background: #ff6b00;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.promo-card h3 {
+    margin-bottom: 8px;
+}
+
+.promo-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.empty-promo {
+    color: #777;
+}
+
+/* ==============================
+   PROMO BERANDA
+============================== */
+
+.promo-section {
+    margin: 60px 0;
+}
+
+.promo-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.promo-card {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.promo-card:hover {
+    transform: translateY(-4px);
+}
+
+.promo-discount {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    color: #fff;
+    background: #ff6b00;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.promo-card h3 {
+    margin-bottom: 8px;
+}
+
+.promo-card p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.promo-card small {
+    color: #888;
+}
+
+.empty-promo {
+    color: #777;
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .promo-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .promo-container {
+        grid-template-columns: 1fr;
+    }
+}
