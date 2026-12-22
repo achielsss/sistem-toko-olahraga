@@ -15,25 +15,30 @@
 
     <!-- FR: Menampilkan detail produk yang dipilih pelanggan -->
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a class="active" href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
 
     <main class="product-detail-container">
-        <div id="productDetail">
-            <p class="loading">Loading product...</p>
+        <div class="product-detail">
+            <div class="product-gallery"><div class="main-product-image"><div class="image-placeholder">👟</div></div></div>
+            <section class="product-info">
+                <p class="product-category">Footwear</p>
+                <h1>Everyday Running Shoes</h1>
+                <div class="product-price">Rp719.000 <span class="old-price">Rp799.000</span></div>
+                <p class="product-description">Sepatu lari ringan dengan bantalan nyaman dan daya cengkeram andal, cocok untuk latihan harian maupun aktivitas akhir pekan.</p>
+                <p class="product-stock">Stock: 24 available</p>
+                <div class="product-options"><label>SELECT SIZE</label><div class="size-options"><span class="size-button">38</span><span class="size-button">39</span><span class="size-button">40</span><span class="size-button">41</span><span class="size-button">42</span><span class="size-button">43</span></div></div>
+                <div class="quantity-section"><label for="quantity">QUANTITY</label><input class="quantity-input" id="quantity" type="number" value="1" min="1"></div>
+                <div class="product-actions"><button type="button" id="addToCart" class="btn-cart">ADD TO CART</button><button type="button" id="addToFavorite" class="btn-favorite" aria-label="Tambah ke favorit">♡</button></div>
+            </section>
         </div>
     </main>
 
-    <div id="footer"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/detail-produk.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

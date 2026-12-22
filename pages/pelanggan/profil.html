@@ -16,11 +16,17 @@
     <link rel="stylesheet" href="../../css/base.css">
     <link rel="stylesheet" href="../../css/components.css">
     <link rel="stylesheet" href="../../css/profil.css">
+<link rel="stylesheet" href="../../css/account-sidebar.css">
 </head>
 
 <body>
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
 
     <main class="account-page">
 
@@ -53,7 +59,7 @@
                         <span>○</span> Favorit
                     </a>
 
-                    <a href="retur-aduan.html"
+                    <a href="riwayat-pesanan.html"
                        class="account-menu-link">
                         <span>○</span> Retur & Aduan
                     </a>
@@ -61,7 +67,7 @@
                     <a href="../../index.html"
                        class="account-menu-link signout-link"
                        id="signOut">
-                        <span>○</span> Sign Out
+                       <span>○</span> Sign In
                     </a>
                 </nav>
             </aside>
@@ -69,15 +75,7 @@
             <div class="account-content">
 
                 <div class="profile-tabs">
-                    <a href="?tab=profil" data-tab="profil">
-                        My Profile
-                    </a>
-
-                    <a href="?tab=alamat" data-tab="alamat">
-                        Alamat Pengiriman
-                    </a>
-                </div>
-
+                  
                 <div class="profile-grid">
 
                     <!-- BAGIAN PROFIL -->
@@ -92,26 +90,26 @@
 
                             <div class="form-group">
                                 <label for="nama">Full Name</label>
-                                <input type="text" id="nama" required>
+                                <input type="text" id="nama" value="Nadia Putri" required>
                             </div>
 
                             <div class="form-group">
                                 <label for="username">Username</label>
-                                <input type="text" id="username" disabled>
+                                <input type="text" id="username" value="nadia.putri" disabled>
                             </div>
 
                             <div class="form-group">
                                 <label for="email">Email</label>
-                                <input type="email" id="email" required>
+                                <input type="email" id="email" value="nadia.putri@example.test" required>
                             </div>
 
                             <div class="form-group">
                                 <label for="no_hp">Phone</label>
-                                <input type="tel" id="no_hp" required>
+                                <input type="tel" id="no_hp" value="0812-3456-7890" required>
                             </div>
 
                             <div class="profile-actions">
-                                <button type="submit" class="btn-primary">
+                                <button type="button" class="btn-primary">
                                     SAVE CHANGES
                                 </button>
 
@@ -149,7 +147,7 @@
                             </div>
 
                             <div class="profile-actions">
-                                <button type="submit" class="btn-primary">
+                                <button type="button" class="btn-primary">
                                     SIMPAN PASSWORD
                                 </button>
 
@@ -175,7 +173,20 @@
                             </div>
                         </div>
 
-                        <div id="addressList" class="address-list"></div>
+                        <div id="addressList" class="address-list">
+                            <article class="address-card primary">
+                                <div class="address-card-top"><h3>Rumah <span class="primary-label">UTAMA</span></h3></div>
+                                <p><strong>Nadia Putri</strong> • 0812-3456-7890</p>
+                                <p>Jl. Melati No. 18, Bandung, Jawa Barat, 40123</p>
+                                <div class="address-actions"><button type="button">Ubah</button><button type="button" class="delete">Hapus</button></div>
+                            </article>
+                            <article class="address-card">
+                                <div class="address-card-top"><h3>Kantor</h3></div>
+                                <p><strong>Nadia Putri</strong> • 0812-3456-7890</p>
+                                <p>Jl. Asia Afrika No. 12, Bandung, Jawa Barat, 40111</p>
+                                <div class="address-actions"><button type="button">Ubah</button><button type="button" class="delete">Hapus</button><button type="button">Jadikan Utama</button></div>
+                            </article>
+                        </div>
 
                         <button type="button"
                                 class="btn-add-address"
@@ -253,7 +264,7 @@
                     Jadikan alamat utama
                 </label>
 
-                <button type="submit" class="btn-primary modal-submit">
+                <button type="button" class="btn-primary modal-submit">
                     SIMPAN ALAMAT
                 </button>
 
@@ -261,23 +272,7 @@
         </div>
     </div>
 
-    <div id="toast" class="profile-toast"></div>
-
-    <div id="footer"></div>
-
-    <!-- DATA DAN UTILITAS PROYEK -->
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-
-    <!-- STORE DAN LOGIKA HALAMAN -->
-    <script src="../../js/store.js"></script>
-    <script src="../../js/profil.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

@@ -1,6 +1,6 @@
 <!-- Memenuhi FR-07 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,12 @@
 </head>
 <body>
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a class="active" href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
 
     <main class="container shop-main">
 
@@ -26,7 +31,12 @@
 
                 <h2>CATEGORIES</h2>
 
-                <div id="categoryFilters"></div>
+                <label class="filter-option"><input type="radio" name="category" checked> All Products</label>
+                <label class="filter-option"><input type="radio" name="category"> Footwear</label>
+                <label class="filter-option"><input type="radio" name="category"> Apparel</label>
+                <label class="filter-option"><input type="radio" name="category"> Fitness</label>
+                <label class="filter-option"><input type="radio" name="category"> Bikes</label>
+                <label class="filter-option"><input type="radio" name="category"> Rackets &amp; Balls</label>
 
             </aside>
 
@@ -34,7 +44,7 @@
 
                 <div class="shop-toolbar">
 
-                    <p id="productCount"></p>
+                    <p>9 products found</p>
 
                     <select id="sortProducts" class="sort-select"
                             aria-label="Sort products">
@@ -46,9 +56,17 @@
 
                 </div>
 
-                <div class="product-grid" id="productGrid"></div>
-
-                <div class="pagination" id="pagination"></div>
+                <div class="product-grid">
+                    <article class="product-card"><a href="detail-produk.html?id=P001"><div class="product-image"><div class="product-placeholder">👟</div><span class="product-badge">SALE</span></div><h3 class="product-name">Everyday Running Shoes</h3></a><p class="product-price">Rp719.000 <span class="old-price">Rp799.000</span></p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P002"><div class="product-image"><div class="product-placeholder">👕</div></div><h3 class="product-name">Performance Training Tee</h3></a><p class="product-price">Rp249.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P003"><div class="product-image"><div class="product-placeholder">🏸</div></div><h3 class="product-name">Badminton Racket</h3></a><p class="product-price">Rp550.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P004"><div class="product-image"><div class="product-placeholder">⚽</div></div><h3 class="product-name">Soccer Ball Size 5</h3></a><p class="product-price">Rp320.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P005"><div class="product-image"><div class="product-placeholder">🏋️</div></div><h3 class="product-name">Dumbbell Set 10kg</h3></a><p class="product-price">Rp450.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P006"><div class="product-image"><div class="product-placeholder">🚴</div></div><h3 class="product-name">Velocity Aero Road Bike</h3></a><p class="product-price">Rp3.490.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P007"><div class="product-image"><div class="product-placeholder">🏃</div></div><h3 class="product-name">FlexPace Home Treadmill</h3></a><p class="product-price">Rp5.450.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P008"><div class="product-image"><div class="product-placeholder">🏓</div></div><h3 class="product-name">Table Tennis Paddle Set</h3></a><p class="product-price">Rp85.000</p></article>
+                    <article class="product-card"><a href="detail-produk.html?id=P009"><div class="product-image"><div class="product-placeholder">🎿</div></div><h3 class="product-name">Alpine Pro Ski &amp; Poles Set</h3></a><p class="product-price">Rp6.450.000</p></article>
+                </div>
 
             </section>
 
@@ -56,18 +74,7 @@
 
     </main>
 
-    <div id="footer"></div>
-    <div id="toast" class="toast" role="status"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/katalog.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

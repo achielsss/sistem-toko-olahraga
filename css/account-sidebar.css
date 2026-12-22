@@ -1,0 +1,120 @@
+
+/* ========================================
+   SHARED ACCOUNT SIDEBAR
+   Digunakan pada Profil, Pesanan, Favorit
+======================================== */
+
+.account-layout {
+    display: grid;
+    grid-template-columns: 275px minmax(0, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.account-sidebar {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 580px;
+    padding: 35px 25px;
+    background: #f5f5f2;
+    border: none;
+    border-radius: 14px;
+}
+
+/* Judul sidebar pada halaman Profil */
+.account-sidebar h3 {
+    margin: 0 0 25px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* Kelompok menu */
+.account-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Semua link menu */
+.account-menu-link,
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 5px;
+    background: transparent;
+    color: #292929;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.account-menu-link:hover,
+.sidebar-link:hover {
+    color: #ed702b;
+}
+
+/* Menu aktif */
+.account-menu-link.active,
+.sidebar-link.active {
+    color: #ed702b;
+    font-weight: 700;
+    background: transparent;
+}
+
+/* Sign Out selalu di bagian bawah */
+.account-menu .signout-link,
+.sidebar-link.sidebar-logout {
+    margin-top: auto;
+}
+
+/* Halaman Pesanan Saya menggunakan link langsung */
+.account-sidebar > .sidebar-logout {
+    margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+    .account-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .account-sidebar {
+        min-height: 500px;
+        padding: 28px 18px;
+    }
+}
+
+@media (max-width: 650px) {
+    .account-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .account-sidebar {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .account-menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .account-menu .signout-link,
+    .account-sidebar > .sidebar-logout {
+        margin-top: 0;
+    }
+}
+/* Membuat menu Profil memenuhi tinggi sidebar */
+.account-menu {
+    flex: 1;
+}

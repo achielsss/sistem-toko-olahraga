@@ -26,10 +26,10 @@
         </div>
 
         <nav class="sidebar-menu">
-            <a href="pesanan.html">Pesanan Masuk</a>
+            <a href="../admin/dasbor.html">Ringkasan Pesanan</a>
             <a href="retur-aduan.html" class="active">Retur & Aduan</a>
             <a href="promo.html">Input Promo</a>
-            <a href="stok.html">Stok Realtime</a>
+            <a href="../gudang/stok-mutasi.html">Stok Realtime</a>
         </nav>
 
         <button type="button" class="logout-btn" id="logoutBtn">
@@ -44,7 +44,7 @@
 
             <div class="admin-info">
                 <div class="admin-avatar">A</div>
-                <span id="adminName">Nama User • Admin Online</span>
+                <span id="adminName">Intan Lestari • Admin Online</span>
             </div>
         </header>
 
@@ -66,11 +66,8 @@
                     </thead>
 
                     <tbody id="returTableBody">
-                        <tr>
-                            <td colspan="6" class="empty-row">
-                                Memuat data retur...
-                            </td>
-                        </tr>
+                        <tr><td>INV-2026-0124</td><td>Nadia Putri</td><td>Running Jacket</td><td>Ukuran tidak sesuai</td><td><span class="status-badge status-menunggu">Menunggu</span></td><td><div class="action-group"><button type="button" class="action-btn approve-btn">Setujui</button><button type="button" class="action-btn reject-btn">Tolak</button></div></td></tr>
+                        <tr><td>INV-2026-0117</td><td>Raka Pratama</td><td>Training Tee</td><td>Produk cacat</td><td><span class="status-badge status-disetujui">Disetujui</span></td><td>Detail</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -93,11 +90,8 @@
                     </thead>
 
                     <tbody id="aduanTableBody">
-                        <tr>
-                            <td colspan="5" class="empty-row">
-                                Memuat data aduan...
-                            </td>
-                        </tr>
+                        <tr><td>Nadia Putri</td><td>Everyday Running Shoes</td><td>Paket diterima dengan kemasan rusak.</td><td><span class="status-badge status-menunggu">Menunggu</span></td><td><button type="button" class="action-btn reply-btn">Tanggapi</button></td></tr>
+                        <tr><td>Raka Pratama</td><td>Badminton Racket</td><td>Mohon informasi ketersediaan ukuran grip.</td><td><span class="status-badge status-dibalas">Dibalas</span></td><td><button type="button" class="action-btn detail-btn">Lihat</button></td></tr>
                     </tbody>
                 </table>
             </div>
@@ -119,7 +113,7 @@
                     ></textarea>
                 </div>
 
-                <button type="submit" class="submit-btn">
+                <button type="button" class="submit-btn">
                     KIRIM TANGGAPAN
                 </button>
 
@@ -128,13 +122,6 @@
 
     </main>
 </div>
-
-<div id="toast" class="toast"></div>
-
-<script src="../../js/config.js"></script>
-<script src="../../js/utils.js"></script>
-<script src="../../js/auth.js"></script>
-<script src="../../js/admin-retur-aduan.js"></script>
 
 </body>
 </html>

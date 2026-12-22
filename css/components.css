@@ -257,11 +257,13 @@
     }
 
     .nav-links {
-        display: none;
+        display: flex;
         width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 15px 0;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 14px;
+        padding: 8px 0;
     }
 
     .nav-links.open {
@@ -269,7 +271,9 @@
     }
 
     .nav-actions {
+        width: 100%;
         gap: 9px;
+        flex-wrap: wrap;
     }
 
     .search-input {

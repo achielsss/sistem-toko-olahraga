@@ -27,7 +27,7 @@
                 <a href="laporan.html" class="menu-link">Laporan</a>
             </nav>
 
-            <button id="logoutBtn" class="logout-btn">Keluar</button>
+            <a href="../../index.html" class="logout-btn">Keluar</a>
         </aside>
 
         <main class="main-content">
@@ -46,22 +46,22 @@
 
                     <div class="summary-card">
                         <p>Penjualan hari ini</p>
-                        <h2 id="salesToday">Rp0</h2>
+                        <h2 id="salesToday">Rp1.850.000</h2>
                     </div>
 
                     <div class="summary-card">
                         <p>Pesanan baru</p>
-                        <h2 id="newOrders">0</h2>
+                        <h2 id="newOrders">8</h2>
                     </div>
 
                     <div class="summary-card">
                         <p>Retur menunggu</p>
-                        <h2 id="pendingReturns">0</h2>
+                        <h2 id="pendingReturns">2</h2>
                     </div>
 
                     <div class="summary-card">
                         <p>Laba bulan ini</p>
-                        <h2 id="monthlyProfit">Rp0</h2>
+                        <h2 id="monthlyProfit">Rp12.450.000</h2>
                     </div>
 
                 </div>
@@ -69,25 +69,20 @@
                 <section class="chart-card">
                     <h2>PENJUALAN 7 HARI TERAKHIR</h2>
 
-                    <div id="salesChart" class="chart-container"></div>
+                    <div id="salesChart" class="chart-container">
+                        <div class="chart-item"><div class="chart-bar" style="height:78px" title="Rp1.250.000"></div><span class="chart-label">Rab</span></div>
+                        <div class="chart-item"><div class="chart-bar" style="height:112px" title="Rp1.800.000"></div><span class="chart-label">Kam</span></div>
+                        <div class="chart-item"><div class="chart-bar" style="height:64px" title="Rp950.000"></div><span class="chart-label">Jum</span></div>
+                        <div class="chart-item"><div class="chart-bar" style="height:154px" title="Rp2.400.000"></div><span class="chart-label">Sab</span></div>
+                        <div class="chart-item"><div class="chart-bar" style="height:96px" title="Rp1.500.000"></div><span class="chart-label">Min</span></div>
+                        <div class="chart-item"><div class="chart-bar" style="height:130px" title="Rp2.000.000"></div><span class="chart-label">Sen</span></div>
+                        <div class="chart-item"><div class="chart-bar today" style="height:120px" title="Rp1.850.000"></div><span class="chart-label">Sel</span></div>
+                    </div>
                 </section>
 
             </section>
         </main>
     </div>
-
-    <div id="toast" class="toast"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-    <script src="../../data/transaksi.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/admin-dasbor.js"></script>
 
 </body>
 </html>

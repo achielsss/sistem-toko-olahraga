@@ -29,7 +29,7 @@
                 <a href="laporan.html" class="menu-link">Laporan</a>
             </nav>
 
-            <button id="logoutBtn" class="logout-btn">Keluar</button>
+            <a href="../../index.html" class="logout-btn">Keluar</a>
         </aside>
 
         <main class="main-content">
@@ -47,7 +47,13 @@
                 <div class="category-panel">
                     <h2>KATEGORI</h2>
 
-                    <div id="categoryList" class="category-list"></div>
+                    <div id="categoryList" class="category-list">
+                        <div class="category-item"><span class="category-name">Footwear</span><div class="category-actions"><button type="button">Ubah</button><span>•</span><button type="button">Hapus</button></div></div>
+                        <div class="category-item"><span class="category-name">Apparel</span><div class="category-actions"><button type="button">Ubah</button><span>•</span><button type="button">Hapus</button></div></div>
+                        <div class="category-item"><span class="category-name">Fitness</span><div class="category-actions"><button type="button">Ubah</button><span>•</span><button type="button">Hapus</button></div></div>
+                        <div class="category-item"><span class="category-name">Bikes</span><div class="category-actions"><button type="button">Ubah</button><span>•</span><button type="button">Hapus</button></div></div>
+                        <div class="category-item"><span class="category-name">Rackets &amp; Balls</span><div class="category-actions"><button type="button">Ubah</button><span>•</span><button type="button">Hapus</button></div></div>
+                    </div>
 
                     <button id="addCategoryBtn" class="category-add-btn">
                         + KATEGORI
@@ -70,7 +76,13 @@
                                 </tr>
                             </thead>
 
-                            <tbody id="productTableBody"></tbody>
+                            <tbody id="productTableBody">
+                                <tr><td>P001</td><td>Everyday Running Shoes</td><td>Footwear</td><td>Rp799.000</td><td>Rp719.000</td><td>24</td><td class="product-actions"><button type="button">Ubah</button> • <button type="button">Hapus</button></td></tr>
+                                <tr><td>P002</td><td>Performance Training Tee</td><td>Apparel</td><td>Rp249.000</td><td>-</td><td>30</td><td class="product-actions"><button type="button">Ubah</button> • <button type="button">Hapus</button></td></tr>
+                                <tr><td>P003</td><td>Badminton Racket</td><td>Rackets &amp; Balls</td><td>Rp550.000</td><td>-</td><td>15</td><td class="product-actions"><button type="button">Ubah</button> • <button type="button">Hapus</button></td></tr>
+                                <tr><td>P004</td><td>Soccer Ball Size 5</td><td>Rackets &amp; Balls</td><td>Rp320.000</td><td>-</td><td>20</td><td class="product-actions"><button type="button">Ubah</button> • <button type="button">Hapus</button></td></tr>
+                                <tr><td>P005</td><td>Dumbbell Set 10kg</td><td>Fitness</td><td>Rp450.000</td><td>-</td><td>12</td><td class="product-actions"><button type="button">Ubah</button> • <button type="button">Hapus</button></td></tr>
+                            </tbody>
                         </table>
                     </div>
 
@@ -97,6 +109,7 @@
                                     <label for="productCategory">Kategori</label>
                                     <select id="productCategory" required>
                                         <option value="">Pilih</option>
+                                        <option>Footwear</option><option>Apparel</option><option>Fitness</option><option>Bikes</option><option>Rackets &amp; Balls</option>
                                     </select>
                                 </div>
 
@@ -162,7 +175,7 @@
                                     BATAL
                                 </button>
 
-                                <button type="submit" class="save-product-btn">
+                                <button type="button" class="save-product-btn">
                                     SIMPAN PRODUK
                                 </button>
                             </div>
@@ -174,18 +187,6 @@
             </section>
         </main>
     </div>
-
-    <div id="toast" class="toast"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/admin-kategori-produk.js"></script>
 
 </body>
 </html>

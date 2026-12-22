@@ -1,0 +1,177 @@
+.cashier-content {
+    padding: 30px;
+}
+
+.cashier-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(280px, .8fr);
+    gap: 20px;
+    align-items: start;
+    margin-bottom: 22px;
+}
+
+.cashier-panel {
+    min-width: 0;
+    padding: 22px;
+    margin-bottom: 22px;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 9px;
+}
+
+.cashier-panel h2 {
+    margin: 0 0 18px;
+    font-size: 16px;
+}
+
+.cashier-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cashier-panel-heading h2 {
+    margin: 0 0 18px;
+}
+
+.cashier-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.cashier-panel th,
+.cashier-panel td {
+    padding: 12px;
+    border-bottom: 1px solid #ededed;
+    text-align: left;
+    font-size: 13px;
+}
+
+.cashier-panel th {
+    color: #666;
+    background: #fafafa;
+}
+
+.cashier-panel .table-wrapper {
+    overflow-x: auto;
+}
+
+.cashier-form-row {
+    display: grid;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.cashier-form-row label,
+.receipt-panel label {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cashier-form-row input,
+.receipt-panel select {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.cashier-button {
+    display: inline-block;
+    padding: 9px 13px;
+    border: 1px solid #222;
+    border-radius: 4px;
+    background: #fff;
+    color: #222;
+    font-weight: 700;
+}
+
+.cashier-button:hover {
+    background: #f36b2b;
+    border-color: #f36b2b;
+    color: white;
+}
+
+.cashier-primary {
+    width: 100%;
+    margin-top: 18px;
+    background: #111;
+    color: white;
+}
+
+.receipt-line,
+.receipt-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.receipt-total {
+    margin: 8px 0 18px;
+    border-bottom: 0;
+    font-size: 17px;
+}
+
+.cashier-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #d96522;
+    font-weight: 700;
+}
+
+.transaction-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e8f5ed;
+    color: #39865d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.transaction-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 25px;
+    margin: 8px 0 24px;
+}
+
+.transaction-meta p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #777;
+    font-size: 13px;
+}
+
+.transaction-meta strong {
+    color: #222;
+    text-align: right;
+}
+
+.transaction-detail .receipt-total {
+    justify-content: flex-end;
+    gap: 40px;
+    margin: 18px 0 0;
+}
+
+@media (max-width: 850px) {
+    .cashier-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .cashier-content {
+        padding: 18px;
+    }
+
+    .transaction-meta {
+        grid-template-columns: 1fr;
+    }
+}

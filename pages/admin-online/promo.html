@@ -26,10 +26,10 @@
         </div>
 
         <nav class="sidebar-menu">
-            <a href="pesanan.html">Pesanan Masuk</a>
+            <a href="../admin/dasbor.html">Ringkasan Pesanan</a>
             <a href="retur-aduan.html">Retur & Aduan</a>
             <a href="promo.html" class="active">Input Promo</a>
-            <a href="stok.html">Stok Realtime</a>
+            <a href="../gudang/stok-mutasi.html">Stok Realtime</a>
         </nav>
 
         <button type="button" id="logoutBtn" class="logout-btn">
@@ -44,7 +44,7 @@
 
             <div class="admin-info">
                 <div class="admin-avatar">A</div>
-                <span id="adminName">Nama User • Admin Online</span>
+                <span id="adminName">Intan Lestari • Admin Online</span>
             </div>
         </header>
 
@@ -62,6 +62,7 @@
                         <input
                             type="text"
                             id="namaPromo"
+                            value="Promo Akhir Tahun"
                             placeholder="Nama promo"
                             required
                         >
@@ -96,6 +97,7 @@
                                 id="diskon"
                                 min="1"
                                 max="100"
+                                value="10"
                                 placeholder="10"
                                 required
                             >
@@ -117,6 +119,7 @@
                             <input
                                 type="date"
                                 id="tanggalMulai"
+                                value="2026-12-01"
                                 required
                             >
                         </div>
@@ -126,12 +129,13 @@
                             <input
                                 type="date"
                                 id="tanggalSelesai"
+                                value="2026-12-31"
                                 required
                             >
                         </div>
                     </div>
 
-                    <button type="submit" class="save-btn">
+                    <button type="button" class="save-btn">
                         SIMPAN PROMO
                     </button>
 
@@ -155,10 +159,12 @@
 
                         <tbody id="promoTableBody">
                             <tr>
-                                <td colspan="3" class="empty-row">
-                                    Belum ada promo aktif.
-                                </td>
+                                <td>Promo Akhir Tahun</td>
+                                <td>10%</td>
+                                <td>31/12/2026</td>
                             </tr>
+                            <tr><td>Racket Fest</td><td>5%</td><td>25/12/2026</td></tr>
+                            <tr><td>Running Week</td><td>15%</td><td>28/12/2026</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -171,15 +177,6 @@
 </div>
 
 <div id="toast" class="toast"></div>
-
-<script src="../../data/user.js"></script>
-<script src="../../data/kategori.js"></script>
-<script src="../../data/produk.js"></script>
-
-<script src="../../js/config.js"></script>
-<script src="../../js/utils.js"></script>
-<script src="../../js/auth.js"></script>
-<script src="../../js/admin-promo.js"></script>
 
 </body>
 </html>

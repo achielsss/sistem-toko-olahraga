@@ -15,29 +15,35 @@
 
     <!-- FR: Menampilkan dan mengelola produk dalam keranjang pelanggan -->
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
 
     <main class="cart-container">
         <h1>SHOPPING BAG</h1>
 
         <div class="cart-layout">
-            <section id="cartItems"></section>
+            <section id="cartItems">
+                <article class="cart-item">
+                    <div class="cart-item-image">👟</div>
+                    <div class="cart-item-info"><h3>Everyday Running Shoes</h3><p>Rp719.000</p><p>Size: 42</p><p>Stock: 24</p><div class="cart-quantity"><button type="button" aria-label="Kurangi jumlah">−</button><span>1</span><button type="button" aria-label="Tambah jumlah">+</button></div></div>
+                    <div class="cart-item-right"><strong>Rp719.000</strong><br><button class="remove-cart" type="button">Remove</button></div>
+                </article>
+                <article class="cart-item">
+                    <div class="cart-item-image">🏸</div>
+                    <div class="cart-item-info"><h3>Badminton Racket</h3><p>Rp550.000</p><p>Stock: 15</p><div class="cart-quantity"><button type="button" aria-label="Kurangi jumlah">−</button><span>1</span><button type="button" aria-label="Tambah jumlah">+</button></div></div>
+                    <div class="cart-item-right"><strong>Rp550.000</strong><br><button class="remove-cart" type="button">Remove</button></div>
+                </article>
+            </section>
 
-            <aside id="cartSummary"></aside>
+            <aside class="cart-summary"><h2>Order Summary</h2><div class="summary-row"><span>Subtotal</span><span>Rp1.269.000</span></div><div class="summary-row"><span>Shipping</span><span>Calculated at checkout</span></div><div class="summary-row summary-total"><span>Total</span><span>Rp1.269.000</span></div><a href="checkout.html" class="checkout-button">PROCEED TO CHECKOUT</a></aside>
         </div>
     </main>
 
-    <div id="footer"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/keranjang.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

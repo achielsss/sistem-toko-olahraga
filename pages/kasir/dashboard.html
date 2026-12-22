@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Kasir - Toko Olahraga</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-layout.css">
+    <link rel="stylesheet" href="../../css/dashboard-kasir.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <div class="sidebar-logo">OLAHRAGA</div><div class="sidebar-role">KASIR</div>
+            <nav class="sidebar-menu"><a class="menu-link active" href="dashboard.html">Dashboard</a><a class="menu-link" href="transaksi.html">Transaksi Baru</a></nav>
+            <a href="../../index.html" class="logout-btn">Keluar</a>
+        </aside>
+        <main class="main-content">
+            <header class="topbar"><h1>Dashboard Kasir</h1><div class="user-info"><span>Raka Pratama</span><span> • Kasir</span></div></header>
+            <section class="cashier-content">
+                <div class="cashier-summary">
+                    <article class="cashier-card"><p>Transaksi hari ini</p><strong>28</strong></article>
+                    <article class="cashier-card"><p>Penjualan hari ini</p><strong>Rp8.475.000</strong></article>
+                    <article class="cashier-card"><p>Rata-rata transaksi</p><strong>Rp302.679</strong></article>
+                </div>
+                <section class="cashier-panel"><div class="cashier-panel-heading"><h2>TRANSAKSI TERBARU</h2><a href="transaksi.html">Buka transaksi →</a></div>
+                    <div class="table-wrapper"><table><thead><tr><th>No. Transaksi</th><th>Waktu</th><th>Kasir</th><th>Metode</th><th>Total</th><th>Status</th></tr></thead>
+                        <tbody><tr><td>OFF-2026-028</td><td>22/12/2026 12:42</td><td>Raka Pratama</td><td>QRIS</td><td>Rp569.000</td><td>Lunas</td></tr><tr><td>OFF-2026-027</td><td>22/12/2026 12:18</td><td>Raka Pratama</td><td>Tunai</td><td>Rp320.000</td><td>Lunas</td></tr><tr><td>OFF-2026-026</td><td>22/12/2026 11:54</td><td>Raka Pratama</td><td>Kartu Debit</td><td>Rp799.000</td><td>Lunas</td></tr></tbody>
+                    </table></div>
+                </section>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

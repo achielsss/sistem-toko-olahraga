@@ -28,7 +28,7 @@
                 <a href="laporan.html" class="menu-link active">Laporan</a>
             </nav>
 
-            <button id="logoutBtn" class="logout-btn">Keluar</button>
+            <a href="../../index.html" class="logout-btn">Keluar</a>
         </aside>
 
         <main class="main-content">
@@ -94,9 +94,12 @@
                 <div class="table-wrapper">
                     <table class="report-table">
 
-                        <thead id="reportTableHead"></thead>
-
-                        <tbody id="reportTableBody"></tbody>
+                        <thead id="reportTableHead"><tr><th>No. Transaksi</th><th>Tanggal</th><th>Jenis</th><th>Pelanggan / Kasir</th><th>Total</th><th>Status</th></tr></thead>
+                        <tbody id="reportTableBody">
+                            <tr><td>INV-2026-0142</td><td>19/12/2026</td><td>Online</td><td>Nadia Putri</td><td>Rp1.269.000</td><td>Menunggu Pembayaran</td></tr>
+                            <tr><td>INV-2026-0138</td><td>15/12/2026</td><td>Online</td><td>Nadia Putri</td><td>Rp320.000</td><td>Selesai</td></tr>
+                            <tr><td>INV-2026-0131</td><td>09/12/2026</td><td>Offline</td><td>Raka Pratama</td><td>Rp498.000</td><td>Dikirim</td></tr>
+                        </tbody>
 
                     </table>
                 </div>
@@ -107,25 +110,12 @@
                         Total penjualan periode ini:
                     </span>
 
-                    <strong id="totalValue">Rp0</strong>
+                    <strong id="totalValue">Rp2.087.000</strong>
                 </div>
 
             </section>
         </main>
     </div>
-
-    <div id="toast" class="toast"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-    <script src="../../data/transaksi.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/admin-laporan.js"></script>
 
 </body>
 </html>

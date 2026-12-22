@@ -1,0 +1,81 @@
+.cashier-content {
+    padding: 30px;
+}
+
+.cashier-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.cashier-card,
+.cashier-panel {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 9px;
+    padding: 22px;
+}
+
+.cashier-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.cashier-card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.cashier-panel h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.cashier-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.cashier-panel-heading a,
+.cashier-panel td a {
+    color: #e96825;
+    font-weight: 700;
+}
+
+.cashier-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.cashier-panel th,
+.cashier-panel td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #ededed;
+    text-align: left;
+    font-size: 13px;
+}
+
+.cashier-panel th {
+    color: #666;
+    background: #fafafa;
+}
+
+.cashier-panel .table-wrapper {
+    overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+    .cashier-content {
+        padding: 18px;
+    }
+
+    .cashier-summary {
+        grid-template-columns: 1fr;
+    }
+}

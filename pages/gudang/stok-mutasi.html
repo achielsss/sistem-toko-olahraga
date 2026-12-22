@@ -39,7 +39,7 @@
                 <h1>Stok Gudang & Mutasi</h1>
 
                 <div class="user-info">
-                    <span id="namaUser">Nama User</span>
+                    <span id="namaUser">Bayu Saputra</span>
                     <span>• Staff Gudang</span>
                 </div>
             </header>
@@ -61,6 +61,7 @@
                                 <label for="produk">Produk</label>
                                 <select id="produk" name="produk" required>
                                     <option value="">Pilih Produk</option>
+                                    <option>Everyday Running Shoes</option><option>Performance Training Tee</option><option>Badminton Racket</option><option>Soccer Ball Size 5</option><option>Dumbbell Set 10kg</option>
                                 </select>
                             </div>
 
@@ -128,7 +129,7 @@
                                 ></textarea>
                             </div>
 
-                            <button type="submit" class="btn-primary">
+                            <button type="button" class="btn-primary">
                                 SIMPAN MUTASI
                             </button>
 
@@ -154,11 +155,10 @@
                                 </thead>
 
                                 <tbody id="stokTable">
-                                    <tr>
-                                        <td colspan="4" class="empty-state">
-                                            Memuat data stok...
-                                        </td>
-                                    </tr>
+                                    <tr><td>Everyday Running Shoes</td><td>Footwear</td><td>24</td><td>Gudang A</td></tr>
+                                    <tr><td>Performance Training Tee</td><td>Apparel</td><td>30</td><td>Gudang B</td></tr>
+                                    <tr><td>Badminton Racket</td><td>Rackets &amp; Balls</td><td>15</td><td>Gudang A</td></tr>
+                                    <tr><td>Soccer Ball Size 5</td><td>Rackets &amp; Balls</td><td>20</td><td>Gudang C</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -187,11 +187,9 @@
                             </thead>
 
                             <tbody id="riwayatTable">
-                                <tr>
-                                    <td colspan="5" class="empty-state">
-                                        Belum ada riwayat mutasi.
-                                    </td>
-                                </tr>
+                                <tr><td>20/12/2026</td><td>Everyday Running Shoes</td><td><span class="mutasi-label mutasi-masuk">Masuk</span></td><td>+12</td><td>Bayu Saputra</td></tr>
+                                <tr><td>19/12/2026</td><td>Badminton Racket</td><td><span class="mutasi-label mutasi-keluar">Keluar</span></td><td>-3</td><td>Bayu Saputra</td></tr>
+                                <tr><td>18/12/2026</td><td>Soccer Ball Size 5</td><td><span class="mutasi-label mutasi-antar">Antar lokasi</span></td><td>5</td><td>Bayu Saputra</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -202,17 +200,6 @@
         </main>
 
     </div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-
-    <script src="../../js/gudang-stok-mutasi.js"></script>
 
 </body>
 </html>

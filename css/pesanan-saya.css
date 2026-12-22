@@ -1,0 +1,489 @@
+
+/* ========================================
+   MY ACCOUNT
+======================================== */
+
+.account-container {
+    width: min(1180px, calc(100% - 50px));
+    margin: 25px auto 70px;
+    color: #171717;
+}
+
+.account-title {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0 0 12px;
+    letter-spacing: 0.3px;
+}
+
+.account-layout {
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr);
+    gap: 28px;
+    min-height: 430px;
+}
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.account-sidebar {
+    background: #f5f5f2;
+    border-radius: 10px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 390px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 7px;
+    color: #222;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    color: #ed702b;
+    font-weight: 700;
+}
+
+.sidebar-logout {
+    margin-top: auto;
+}
+
+/* ========================================
+   ORDERS CONTENT
+======================================== */
+
+.orders-content {
+    min-width: 0;
+    padding-top: 4px;
+}
+
+.orders-heading {
+    margin-bottom: 17px;
+}
+
+.orders-heading h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.orders-heading p {
+    margin: 6px 0 0;
+    color: #999;
+    font-size: 12px;
+}
+
+/* ========================================
+   FILTER
+======================================== */
+
+.order-filters {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-bottom: 17px;
+    scrollbar-width: thin;
+}
+
+.filter-button {
+    flex: 1;
+    min-width: max-content;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 25px;
+    background: #f3f3f0;
+    color: #333;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-button:hover {
+    background: #e9e9e6;
+}
+
+.filter-button.active {
+    background: #f47735;
+    color: #fff;
+}
+
+/* ========================================
+   ORDER CARD
+======================================== */
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-card {
+    border: 1px solid #e8e8e8;
+    border-radius: 9px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 16px;
+    background: #fafafa;
+    border-bottom: 1px solid #ededed;
+}
+
+.order-identity {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.order-number {
+    color: #222;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.order-date {
+    color: #999;
+    font-size: 10px;
+}
+
+.order-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-menunggu {
+    color: #b7791f;
+    background: #fff4d9;
+}
+
+.status-diproses {
+    color: #2563a6;
+    background: #e9f3ff;
+}
+
+.status-dikirim {
+    color: #7650ae;
+    background: #f1eaff;
+}
+
+.status-selesai {
+    color: #27804d;
+    background: #e7f7ed;
+}
+
+.status-retur {
+    color: #bd4a4a;
+    background: #ffeded;
+}
+
+/* ========================================
+   PRODUCT LIST
+======================================== */
+
+.order-products {
+    padding: 5px 16px;
+}
+
+.order-product {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.order-product:last-child {
+    border-bottom: none;
+}
+
+.order-product-image {
+    width: 76px;
+    height: 76px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 7px;
+    background: #f5f5f5;
+}
+
+.order-product-placeholder {
+    width: 76px;
+    height: 76px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    background: #f3f3f3;
+    color: #aaa;
+    font-size: 10px;
+}
+
+.order-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-product-info h3 {
+    margin: 0 0 7px;
+    color: #222;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.order-product-info p {
+    margin: 4px 0;
+    color: #999;
+    font-size: 11px;
+}
+
+.order-product-price {
+    min-width: 105px;
+    text-align: right;
+}
+
+.order-product-price strong {
+    color: #222;
+    font-size: 12px;
+}
+
+/* ========================================
+   ORDER FOOTER
+======================================== */
+
+.order-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 14px 16px;
+    border-top: 1px solid #ededed;
+    background: #fff;
+}
+
+.order-total {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.order-total span {
+    color: #999;
+    font-size: 10px;
+}
+
+.order-total strong {
+    color: #222;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.order-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.order-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 0 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.order-action:hover {
+    border-color: #ed702b;
+    color: #ed702b;
+}
+
+.order-action.primary {
+    border-color: #111;
+    background: #111;
+    color: #fff;
+}
+
+.order-action.primary:hover {
+    border-color: #ed702b;
+    background: #ed702b;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.orders-empty {
+    padding: 55px 20px;
+    border: 1px dashed #ddd;
+    border-radius: 9px;
+    text-align: center;
+    background: #fafafa;
+}
+
+.orders-empty-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #f0f0ed;
+    color: #888;
+    font-size: 23px;
+}
+
+.orders-empty h3 {
+    margin: 0 0 7px;
+    color: #333;
+    font-size: 15px;
+}
+
+.orders-empty p {
+    margin: 0;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.orders-empty a {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 10px 18px;
+    border-radius: 5px;
+    background: #111;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.orders-loading {
+    padding: 30px;
+    color: #999;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 800px) {
+    .account-layout {
+        grid-template-columns: 175px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .account-sidebar {
+        padding: 18px 12px;
+    }
+}
+
+@media (max-width: 650px) {
+    .account-container {
+        width: calc(100% - 28px);
+        margin-top: 22px;
+    }
+
+    .account-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .account-sidebar {
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+    }
+
+    .sidebar-logout {
+        margin-top: 0;
+    }
+
+    .orders-heading h2 {
+        font-size: 17px;
+    }
+
+    .order-product-image,
+    .order-product-placeholder {
+        width: 65px;
+        height: 65px;
+    }
+
+    .order-product-price {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .order-card-header,
+    .order-card-footer {
+        align-items: flex-start;
+    }
+
+    .order-card-footer {
+        flex-direction: column;
+    }
+
+    .order-actions {
+        width: 100%;
+    }
+
+    .order-action {
+        flex: 1;
+    }
+
+    .order-product {
+        gap: 10px;
+    }
+
+    .order-product-info h3 {
+        font-size: 11px;
+    }
+
+    .order-product-price strong {
+        font-size: 10px;
+    }
+
+    .order-total strong {
+        font-size: 15px;
+    }
+}

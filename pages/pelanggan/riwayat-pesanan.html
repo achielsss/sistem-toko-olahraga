@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Saya - SportStore</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/pesanan-saya.css">
+    <link rel="stylesheet" href="../../css/account-sidebar.css">
+</head>
+<body>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
+    <main class="account-container">
+        <h1 class="account-title">MY ACCOUNT</h1>
+        <div class="account-layout">
+            <aside class="account-sidebar">
+                <a href="profil.html" class="sidebar-link"><span>○</span> Profil &amp; Alamat</a>
+                <a href="riwayat-pesanan.html" class="sidebar-link active"><span>●</span> Pesanan Saya</a>
+                <a href="favorit.html" class="sidebar-link"><span>○</span> Favorit</a>
+                <a href="riwayat-pesanan.html" class="sidebar-link"><span>○</span> Retur &amp; Aduan</a>
+                <a href="../../index.html" class="sidebar-link sidebar-logout"><span>○</span> Sign In</a>
+            </aside>
+            <section class="orders-content">
+                <div class="orders-heading"><div><h2>MY ORDERS</h2><p>Lihat dan pantau semua pesanan kamu.</p></div></div>
+                <div class="order-filters">
+                    <span class="filter-button active">Semua</span><span class="filter-button">Menunggu Bayar</span><span class="filter-button">Diproses</span><span class="filter-button">Dikirim</span><span class="filter-button">Selesai</span><span class="filter-button">Retur</span>
+                </div>
+                <div class="orders-list">
+                    <article class="order-card">
+                        <header class="order-card-header"><div class="order-identity"><span class="order-number">INV-2026-0142</span><span class="order-date">19/12/2026</span></div><span class="order-status status-menunggu">Menunggu Bayar</span></header>
+                        <div class="order-products">
+                            <div class="order-product"><div class="order-product-placeholder">👟</div><div class="order-product-info"><h3>Everyday Running Shoes</h3><p>Ukuran: 42</p><p>Jumlah: 1 produk</p></div><div class="order-product-price"><strong>Rp719.000</strong></div></div>
+                            <div class="order-product"><div class="order-product-placeholder">🏸</div><div class="order-product-info"><h3>Badminton Racket</h3><p>Jumlah: 1 produk</p></div><div class="order-product-price"><strong>Rp550.000</strong></div></div>
+                        </div>
+                        <footer class="order-card-footer"><div class="order-total"><span>Total Pesanan</span><strong>Rp1.269.000</strong></div><div class="order-actions"><a href="konfirmasi-pembayaran.html" class="order-action">Detail Pesanan</a><a href="konfirmasi-pembayaran.html" class="order-action primary">Bayar Sekarang</a></div></footer>
+                    </article>
+                    <article class="order-card">
+                        <header class="order-card-header"><div class="order-identity"><span class="order-number">INV-2026-0138</span><span class="order-date">15/12/2026</span></div><span class="order-status status-selesai">Selesai</span></header>
+                        <div class="order-products"><div class="order-product"><div class="order-product-placeholder">⚽</div><div class="order-product-info"><h3>Soccer Ball Size 5</h3><p>Jumlah: 1 produk</p></div><div class="order-product-price"><strong>Rp320.000</strong></div></div></div>
+                        <footer class="order-card-footer"><div class="order-total"><span>Total Pesanan</span><strong>Rp320.000</strong></div><div class="order-actions"><a href="konfirmasi-pembayaran.html" class="order-action">Detail Pesanan</a><button type="button" class="order-action">Ajukan Retur</button></div></footer>
+                    </article>
+                    <article class="order-card">
+                        <header class="order-card-header"><div class="order-identity"><span class="order-number">INV-2026-0131</span><span class="order-date">09/12/2026</span></div><span class="order-status status-dikirim">Dikirim</span></header>
+                        <div class="order-products"><div class="order-product"><div class="order-product-placeholder">👕</div><div class="order-product-info"><h3>Performance Training Tee</h3><p>Ukuran: M</p><p>Jumlah: 2 produk</p></div><div class="order-product-price"><strong>Rp498.000</strong></div></div></div>
+                        <footer class="order-card-footer"><div class="order-total"><span>Total Pesanan</span><strong>Rp498.000</strong></div><div class="order-actions"><a href="konfirmasi-pembayaran.html" class="order-action">Detail Pesanan</a></div></footer>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
+</body>
+</html>

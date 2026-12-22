@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konfirmasi Pembayaran - Toko Olahraga</title>
+
+<link rel="stylesheet" href="../../css/variables.css">
+<link rel="stylesheet" href="../../css/base.css">
+<link rel="stylesheet" href="../../css/components.css">
+<link rel="stylesheet" href="../../css/konfirmasi-pembayaran.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
+
+    <main class="confirmation-container">
+
+        <h1 class="page-title">KONFIRMASI PEMBAYARAN</h1>
+
+        <section class="confirmation-layout">
+
+            <!-- INFORMASI PEMBAYARAN -->
+            <div class="payment-information">
+
+                <div class="information-row">
+                    <span>No. Pesanan</span>
+                    <strong id="nomorPesanan">INV-2026-0142</strong>
+                </div>
+
+                <div class="information-row">
+                    <span>Total tagihan</span>
+                    <strong id="totalTagihan">Rp1.269.000</strong>
+                </div>
+
+                <div class="information-row">
+                    <span>Metode</span>
+                    <strong id="metodePembayaran">Bank Transfer</strong>
+                </div>
+
+                <div class="information-row">
+                    <span>Batas bayar</span>
+                    <strong>1 x 24 jam</strong>
+                </div>
+
+                <!-- REKENING TUJUAN -->
+                <div class="destination-section">
+
+                    <strong>Rekening tujuan</strong>
+
+                    <div
+                        class="bank-information"
+                        id="informasiTujuan"
+                    >
+                        <div class="bank-card">
+                            BCA • 234 564 345 - a.n. Toko Olahraga
+                        </div>
+                    </div>
+
+                    <p id="catatanPembayaran" class="payment-note">
+                        Pastikan nominal pembayaran sesuai dengan total tagihan.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- AKSI PEMBAYARAN -->
+            <div class="payment-action">
+
+                <label
+                    for="buktiPembayaranKonfirmasi"
+                    class="upload-box"
+                >
+
+                    <span id="teksUpload">
+                        Unggah bukti pembayaran
+                        <br>
+                        (JPG/PNG/PDF)
+                    </span>
+
+                    <small>Belum ada file yang dipilih.</small>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="buktiPembayaranKonfirmasi"
+                    accept=".jpg,.jpeg,.png,.pdf"
+                    hidden
+                >
+
+                <button
+                    type="button"
+                    id="tombolKonfirmasi"
+                    class="btn-confirm"
+                >
+                    SAYA SUDAH BAYAR
+                </button>
+
+                <!-- STATUS PEMBAYARAN -->
+                <div class="payment-status">
+
+                    <p class="status-title">
+                        Status:
+                    </p>
+
+                    <div class="status-progress">
+
+                        <span
+                            class="status-step active"
+                            id="statusMenunggu"
+                        >
+                            ● Menunggu pembayaran
+                        </span>
+
+                        <span
+                            class="status-step"
+                            id="statusDibayar"
+                        >
+                            ○ Dibayar
+                        </span>
+
+                        <span
+                            class="status-step"
+                            id="statusDiproses"
+                        >
+                            ○ Diproses
+                        </span>
+
+                    </div>
+
+                    <p
+                        id="statusPembayaran"
+                        class="status-description"
+                    >
+                        Menunggu pembayaran dari pelanggan.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
+
+</body>
+</html>

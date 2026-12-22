@@ -1,6 +1,6 @@
 <!-- Memenuhi FR-07 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,10 +11,30 @@
     <link rel="stylesheet" href="../../css/base.css">
     <link rel="stylesheet" href="../../css/components.css">
     <link rel="stylesheet" href="../../css/beranda.css">
+    <link rel="stylesheet" href="../../css/account-sidebar.css">
 </head>
 <body>
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container">
+        <header class="navbar">
+            <a href="beranda.html" class="logo">OLAHRAGA</a>
+            <nav class="nav-links" aria-label="Navigasi utama">
+                <a class="active" href="beranda.html">HOME</a>
+                <a href="katalog.html">SHOP</a>
+                <a href="katalog.html?category=Footwear">MEN</a>
+                <a href="katalog.html?category=Apparel">WOMEN</a>
+                <a href="katalog.html?category=Fitness">SPORTS</a>
+                <a href="katalog.html?promo=true">SALE / PROMO</a>
+            </nav>
+            <div class="nav-actions">
+                <input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk">
+                <a href="favorit.html" class="nav-wishlist">WISHLIST</a>
+                <a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a>
+                <a href="profil.html" class="nav-profile-button" aria-label="Profil pelanggan">Nadia ⌄</a>
+            </div>
+        </header>
+    </div>
 
     <main class="container home-main">
 
@@ -49,7 +69,7 @@
 
             <div class="sport-grid">
 
-                <a href="katalog.html?category=Footwear"
+                <a href="katalog.html?category=Rackets%20%26%20Balls"
                    class="sport-card soccer">
                     SOCCER
                 </a>
@@ -87,7 +107,36 @@
 
             </div>
 
-            <div class="product-grid" id="newProducts"></div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <a href="detail-produk.html?id=P001">
+                        <div class="product-image"><div class="product-placeholder">👟</div><span class="product-badge">SALE</span></div>
+                        <h3 class="product-name">Everyday Running Shoes</h3>
+                    </a>
+                    <p class="product-price">Rp719.000 <span class="old-price">Rp799.000</span></p>
+                </article>
+                <article class="product-card">
+                    <a href="detail-produk.html?id=P002">
+                        <div class="product-image"><div class="product-placeholder">👕</div></div>
+                        <h3 class="product-name">Performance Training Tee</h3>
+                    </a>
+                    <p class="product-price">Rp249.000</p>
+                </article>
+                <article class="product-card">
+                    <a href="detail-produk.html?id=P003">
+                        <div class="product-image"><div class="product-placeholder">🏸</div></div>
+                        <h3 class="product-name">Badminton Racket</h3>
+                    </a>
+                    <p class="product-price">Rp550.000</p>
+                </article>
+                <article class="product-card">
+                    <a href="detail-produk.html?id=P004">
+                        <div class="product-image"><div class="product-placeholder">⚽</div></div>
+                        <h3 class="product-name">Soccer Ball Size 5</h3>
+                    </a>
+                    <p class="product-price">Rp320.000</p>
+                </article>
+            </div>
 
         </section>
         <section class="promo-section">
@@ -96,23 +145,16 @@
         <p>Nikmati penawaran menarik dari kami.</p>
     </div>
 
-    <div id="promoContainer" class="promo-container"></div>
+    <div class="promo-container">
+        <article class="promo-card"><span class="promo-discount">10% OFF</span><h3>Promo Akhir Tahun</h3><p>Semua produk pilihan</p><small>Berlaku sampai 31/12/2026</small></article>
+        <article class="promo-card"><span class="promo-discount">5% OFF</span><h3>Racket Fest</h3><p>Badminton Racket</p><small>Berlaku sampai 25/12/2026</small></article>
+        <article class="promo-card"><span class="promo-discount">15% OFF</span><h3>Running Week</h3><p>Everyday Running Shoes</p><small>Berlaku sampai 28/12/2026</small></article>
+    </div>
 </section>
 
     </main>
 
-    <div id="footer"></div>
-    <div id="toast" class="toast" role="status"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/beranda.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

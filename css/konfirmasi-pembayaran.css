@@ -1,0 +1,442 @@
+
+/* =====================================
+   KONFIRMASI PEMBAYARAN
+===================================== */
+
+.shipping-banner {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 9px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.confirmation-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 32px 50px;
+}
+
+.page-title {
+    font-size: 25px;
+    font-weight: 700;
+    color: #111;
+    margin: 12px 0 25px;
+}
+
+/* =====================================
+   LAYOUT UTAMA
+===================================== */
+
+.confirmation-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+/* =====================================
+   INFORMASI PEMBAYARAN
+===================================== */
+
+.payment-information {
+    background: #f5f5f1;
+    border-radius: 10px;
+    padding: 28px 25px;
+    min-height: 395px;
+}
+
+.information-row {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 13px;
+}
+
+.information-row span {
+    color: #777;
+}
+
+.information-row strong {
+    color: #111;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   REKENING TUJUAN
+===================================== */
+
+.destination-section {
+    margin-top: 38px;
+    font-size: 13px;
+}
+
+.destination-section > strong {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.bank-information {
+    color: #222;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.bank-card {
+    max-width: 100%;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #222;
+}
+
+/* Elemen rekening yang dibuat oleh JavaScript */
+
+.bank-card-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.bank-label {
+    display: none;
+}
+
+.bank-name {
+    font-size: 12px;
+    font-weight: 700;
+    font-style: normal;
+    color: #222;
+}
+
+.bank-card-body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+}
+
+.bank-card-body small {
+    display: none;
+}
+
+.account-number {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #222;
+}
+
+.account-holder {
+    font-size: 12px;
+    color: #222;
+}
+
+.payment-note {
+    margin-top: 10px;
+    color: #777;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   E-WALLET
+===================================== */
+
+.ewallet-card {
+    max-width: 100%;
+    min-height: auto;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #222;
+}
+
+.ewallet-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ewallet-label {
+    display: none;
+}
+
+.ewallet-header strong {
+    font-size: 12px;
+    color: #222;
+}
+
+.ewallet-body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.ewallet-body small {
+    display: none;
+}
+
+.ewallet-method {
+    font-size: 12px;
+    font-weight: 400;
+    color: #222;
+}
+
+.ewallet-owner {
+    font-size: 12px;
+    color: #222;
+}
+
+/* =====================================
+   QRIS
+===================================== */
+
+.qris-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.qris-placeholder {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.qris-placeholder span,
+.qris-placeholder strong {
+    background: transparent;
+    padding: 0;
+    color: #222;
+    font-size: 12px;
+}
+
+.qris-information {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.qris-information strong {
+    font-size: 13px;
+}
+
+.qris-information span,
+.qris-information small {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.5;
+}
+
+/* =====================================
+   BAGIAN KANAN
+===================================== */
+
+.payment-action {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* =====================================
+   UPLOAD BUKTI PEMBAYARAN
+===================================== */
+
+.upload-box {
+    width: 100%;
+    height: 228px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.4;
+    transition: 0.2s;
+    padding: 20px;
+}
+
+.upload-box:hover {
+    border-color: #999;
+    background: #fafafa;
+}
+
+.upload-box small {
+    display: block;
+    margin-top: 10px;
+    color: #ed7d19;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   TOMBOL KONFIRMASI
+===================================== */
+
+.btn-confirm {
+    width: 100%;
+    height: 44px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 4px;
+    background: #111;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-confirm:hover {
+    background: #333;
+}
+
+.btn-confirm:disabled {
+    background: #777;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   STATUS PEMBAYARAN
+===================================== */
+
+.payment-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 27px;
+}
+
+.status-title {
+    margin: 0;
+    color: #ed7d19;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-progress {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.status-step {
+    color: #ed7d19;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.status-step.active {
+    color: #ed7d19;
+    font-weight: 700;
+}
+
+.status-description {
+    display: none;
+    width: 100%;
+    margin-top: 8px;
+    color: #777;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .confirmation-container {
+        padding: 20px 16px 35px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .confirmation-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .payment-information {
+        min-height: auto;
+        padding: 24px 18px;
+    }
+
+    .information-row {
+        grid-template-columns: 40% 60%;
+        margin-bottom: 22px;
+    }
+
+    .upload-box {
+        height: 190px;
+    }
+
+    .payment-status {
+        gap: 7px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .confirmation-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .information-row strong {
+        font-size: 12px;
+    }
+
+    .qris-detail {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .status-progress {
+        gap: 6px;
+    }
+
+    .status-step {
+        font-size: 10px;
+    }
+}

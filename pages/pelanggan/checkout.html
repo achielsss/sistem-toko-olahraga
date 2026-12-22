@@ -15,82 +15,212 @@
 
     <!-- FR: Mengelola alamat pengiriman, ringkasan pesanan, dan pembayaran pelanggan -->
 
-    <div id="navbar"></div>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container"><header class="navbar">
+        <a href="beranda.html" class="logo">OLAHRAGA</a>
+        <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
+        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
+    </header></div>
 
     <main class="checkout-container">
-        <h1>CHECKOUT</h1>
+
+        <div class="checkout-heading">
+            <div>
+                <span class="checkout-eyebrow">SPORTSTORE / ORDER</span>
+                <h1>CHECKOUT</h1>
+                <p>Lengkapi informasi pengiriman dan pembayaran pesanan kamu.</p>
+            </div>
+        </div>
 
         <form id="checkoutForm">
 
             <div class="checkout-layout">
 
+                <!-- BAGIAN KIRI -->
                 <section class="checkout-left">
 
+                    <!-- SHIPPING ADDRESS -->
                     <div class="checkout-card">
-                        <h2>Shipping Address</h2>
 
-                        <div class="form-group">
-                            <label for="namaPenerima">Full Name</label>
-                            <input type="text" id="namaPenerima" required>
+                        <div class="section-heading">
+                            <div class="section-icon">01</div>
+                            <div>
+                                <h2>Shipping Address</h2>
+                                <p>Pilih alamat tujuan pengiriman pesanan.</p>
+                            </div>
                         </div>
 
-                        <div class="form-group">
-                            <label for="telepon">Phone Number</label>
-                            <input type="tel" id="telepon" required>
+                        <div id="daftarAlamatCheckout">
+                            <label class="checkout-address-option">
+                                <input type="radio" name="alamatCheckout" checked>
+                                <span class="checkout-address-info">
+                                    <span class="checkout-address-heading"><strong>Rumah</strong><span class="badge-utama">Alamat Utama</span></span>
+                                    <span>Nadia Putri</span><span>0812-3456-7890</span>
+                                    <span>Jl. Melati No. 18, Bandung, Jawa Barat, 40123</span>
+                                </span>
+                            </label>
                         </div>
 
-                        <div class="form-group">
-                            <label for="alamat">Full Address</label>
-                            <textarea id="alamat" rows="3" required></textarea>
+                        <div class="address-divider"></div>
+
+                        <div class="form-section-title">
+                            <h3>Recipient Information</h3>
+                            <span>Detail penerima</span>
                         </div>
 
-                        <div class="form-group">
-                            <label for="kota">City</label>
-                            <input type="text" id="kota" required>
+                        <div class="form-grid">
+
+                            <div class="form-group full-width">
+                                <label for="namaPenerima">Full Name</label>
+                                <input
+                                    type="text"
+                                    id="namaPenerima"
+                                    placeholder="Nama penerima"
+                                    required
+                                    value="Nadia Putri"
+                                    readonly
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="telepon">Phone Number</label>
+                                <input
+                                    type="tel"
+                                    id="telepon"
+                                    placeholder="Nomor telepon"
+                                    required
+                                    value="0812-3456-7890"
+                                    readonly
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="alamat">Full Address</label>
+                                <textarea
+                                    id="alamat"
+                                    rows="3"
+                                    placeholder="Alamat lengkap"
+                                    required
+                                    readonly
+                                >Jl. Melati No. 18
+                                </textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="kota">City</label>
+                                <input
+                                    type="text"
+                                    id="kota"
+                                    placeholder="Kota"
+                                    required
+                                    value="Bandung"
+                                    readonly
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="provinsi">Province</label>
+                                <input
+                                    type="text"
+                                    id="provinsi"
+                                    placeholder="Provinsi"
+                                    required
+                                    value="Jawa Barat"
+                                    readonly
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="kodePos">Postal Code</label>
+                                <input
+                                    type="text"
+                                    id="kodePos"
+                                    placeholder="Kode pos"
+                                    required
+                                    value="40123"
+                                    readonly
+                                >
+                            </div>
+
                         </div>
 
-                        <!-- EKSTENSI (tidak di SRS): Input provinsi -->
-                        <div class="form-group">
-                            <label for="provinsi">Province</label>
-                            <input type="text" id="provinsi" required>
-                        </div>
+                        <a href="profil.html?tab=alamat" class="manage-address-link">
+                            <span>+</span> Manage Shipping Addresses
+                        </a>
 
-                        <div class="form-group">
-                            <label for="kodePos">Postal Code</label>
-                            <input type="text" id="kodePos" required>
-                        </div>
                     </div>
 
+                    <!-- PAYMENT METHOD -->
                     <div class="checkout-card">
-                        <h2>Payment Method</h2>
 
-                        <div class="payment-option">
-                            <label>
-                                <input type="radio" name="metodePembayaran"
-                                    value="Bank Transfer" required>
-                                Bank Transfer
-                            </label>
+                        <div class="section-heading">
+                            <div class="section-icon">02</div>
+                            <div>
+                                <h2>Payment Method</h2>
+                                <p>Pilih metode pembayaran yang tersedia.</p>
+                            </div>
                         </div>
 
-                        <div class="payment-option">
-                            <label>
-                                <input type="radio" name="metodePembayaran"
-                                    value="E-Wallet">
-                                E-Wallet
-                            </label>
-                        </div>
+                        <div class="payment-options">
 
-                        <div class="payment-option">
-                            <label>
-                                <input type="radio" name="metodePembayaran"
-                                    value="QRIS">
-                                QRIS
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="metodePembayaran"
+                                    value="Bank Transfer"
+                                    required
+                                >
+
+                                <span class="payment-option-icon">B</span>
+
+                                <span class="payment-option-info">
+                                    <strong>Bank Transfer</strong>
+                                    <small>Transfer melalui rekening bank.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
                             </label>
+
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="metodePembayaran"
+                                    value="E-Wallet"
+                                >
+
+                                <span class="payment-option-icon">E</span>
+
+                                <span class="payment-option-info">
+                                    <strong>E-Wallet</strong>
+                                    <small>Pembayaran melalui dompet digital.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
+                            </label>
+
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="metodePembayaran"
+                                    value="QRIS"
+                                >
+
+                                <span class="payment-option-icon">Q</span>
+
+                                <span class="payment-option-info">
+                                    <strong>QRIS</strong>
+                                    <small>Pembayaran menggunakan QRIS.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
+                            </label>
+
                         </div>
 
                         <div class="form-group proof-upload">
                             <label for="buktiPembayaran">
                                 Upload Payment Proof
+                                <span class="optional-label">Optional</span>
                             </label>
 
                             <input
@@ -99,56 +229,71 @@
                                 accept="image/*,.pdf"
                             >
 
-                            <small id="namaFile">
+                            <small id="namaFileBukti">
                                 Upload your payment proof (simulation).
                             </small>
                         </div>
+
                     </div>
 
                 </section>
 
+                <!-- BAGIAN KANAN -->
                 <aside class="checkout-card order-card">
-                    <h2>Order Summary</h2>
 
-                    <div id="orderItems"></div>
+                    <div class="section-heading">
+                        <div class="section-icon">03</div>
+                        <div>
+                            <h2>Order Summary</h2>
+                            <p>Detail pesanan kamu.</p>
+                        </div>
+                    </div>
+
+                    <div id="orderItems">
+                        <article class="checkout-item"><div class="checkout-item-visual">👟</div><div class="checkout-item-info"><h4>Everyday Running Shoes</h4><p>Ukuran: 42</p><p>Jumlah: 1</p><p>Rp719.000</p></div><strong class="checkout-item-total">Rp719.000</strong></article>
+                        <article class="checkout-item"><div class="checkout-item-visual">🏸</div><div class="checkout-item-info"><h4>Badminton Racket</h4><p>Jumlah: 1</p><p>Rp550.000</p></div><strong class="checkout-item-total">Rp550.000</strong></article>
+                    </div>
+
+                    <div class="summary-divider"></div>
 
                     <div class="summary-row">
                         <span>Subtotal</span>
-                        <strong id="subtotal">Rp0</strong>
+                        <strong id="subtotal">Rp1.269.000</strong>
                     </div>
 
                     <div class="summary-row summary-total">
-                        <span>Total</span>
-                        <strong id="total">Rp0</strong>
+                        <span>Total Payment</span>
+                        <strong id="total">Rp1.269.000</strong>
                     </div>
 
-                    <button type="submit" class="place-order-button">
+                    <button type="button" class="place-order-button">
                         CONFIRM ORDER
+                        <span>→</span>
                     </button>
+
+                    <div class="checkout-security">
+                        <span>✓</span>
+                        <p>
+                            Your order information is securely saved.
+                        </p>
+                    </div>
 
                     <p class="checkout-note">
                         This is a frontend payment simulation.
                         No real payment will be processed.
                     </p>
+
                 </aside>
 
             </div>
+
         </form>
 
-        <div id="checkoutMessage"></div>
+        <p class="checkout-note">Contoh pesanan: INV-2026-0142 • Total Rp1.269.000</p>
+
     </main>
 
-    <div id="footer"></div>
-
-    <script src="../../data/user.js"></script>
-    <script src="../../data/kategori.js"></script>
-    <script src="../../data/produk.js"></script>
-
-    <script src="../../js/config.js"></script>
-    <script src="../../js/utils.js"></script>
-    <script src="../../js/auth.js"></script>
-    <script src="../../js/components.js"></script>
-    <script src="../../js/checkout.js"></script>
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 
 </body>
 </html>

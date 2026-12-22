@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi Kasir - Toko Olahraga</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin-layout.css">
+    <link rel="stylesheet" href="../../css/transaksi-kasir.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <div class="sidebar-logo">OLAHRAGA</div><div class="sidebar-role">KASIR</div>
+            <nav class="sidebar-menu"><a class="menu-link" href="dashboard.html">Dashboard</a><a class="menu-link active" href="transaksi.html">Transaksi Baru</a></nav>
+            <a href="../../index.html" class="logout-btn">Keluar</a>
+        </aside>
+        <main class="main-content">
+            <header class="topbar"><h1>Transaksi Kasir</h1><div class="user-info"><span>Raka Pratama</span><span> • Kasir</span></div></header>
+            <section class="cashier-content">
+                <div class="cashier-columns">
+                    <section class="cashier-panel"><h2>TAMBAH PRODUK</h2>
+                        <div class="cashier-form-row"><label for="cariProduk">Cari produk</label><input id="cariProduk" type="search" placeholder="Nama atau kode produk"></div>
+                        <div class="table-wrapper"><table><thead><tr><th>Kode</th><th>Produk</th><th>Harga</th><th>Stok</th><th>Aksi</th></tr></thead>
+                            <tbody><tr><td>P001</td><td>Everyday Running Shoes</td><td>Rp799.000</td><td>24</td><td><button type="button" class="cashier-button">Pilih</button></td></tr><tr><td>P002</td><td>Performance Training Tee</td><td>Rp249.000</td><td>30</td><td><button type="button" class="cashier-button">Pilih</button></td></tr><tr><td>P003</td><td>Badminton Racket</td><td>Rp550.000</td><td>15</td><td><button type="button" class="cashier-button">Pilih</button></td></tr><tr><td>P004</td><td>Soccer Ball Size 5</td><td>Rp320.000</td><td>20</td><td><button type="button" class="cashier-button">Pilih</button></td></tr></tbody>
+                        </table></div>
+                    </section>
+                    <aside class="cashier-panel receipt-panel"><h2>RINGKASAN BELANJA</h2>
+                        <div class="receipt-line"><span>Everyday Running Shoes × 1</span><strong>Rp799.000</strong></div>
+                        <div class="receipt-line"><span>Soccer Ball Size 5 × 1</span><strong>Rp320.000</strong></div>
+                        <div class="receipt-total"><span>Total</span><strong>Rp1.119.000</strong></div>
+                        <label for="paymentMethod">Metode pembayaran</label><select id="paymentMethod"><option>Tunai</option><option>QRIS</option><option>Kartu Debit</option></select>
+                        <button class="cashier-button cashier-primary" type="button">Selesaikan Pembayaran</button>
+                    </aside>
+                </div>
+                <section class="cashier-panel"><div class="cashier-panel-heading"><h2>RIWAYAT TRANSAKSI</h2></div>
+                    <div class="table-wrapper"><table><thead><tr><th>No. Transaksi</th><th>Tanggal</th><th>Pelanggan</th><th>Metode</th><th>Total</th><th>Detail</th></tr></thead>
+                        <tbody><tr><td>OFF-2026-028</td><td>22/12/2026</td><td>Pelanggan Umum</td><td>QRIS</td><td>Rp569.000</td><td><a href="detail.transaksi.html">Lihat</a></td></tr><tr><td>OFF-2026-027</td><td>22/12/2026</td><td>Pelanggan Umum</td><td>Tunai</td><td>Rp320.000</td><td><a href="detail.transaksi.html">Lihat</a></td></tr></tbody>
+                    </table></div>
+                </section>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
