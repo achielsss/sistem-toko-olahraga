@@ -22,6 +22,8 @@
 .logo {
     font-size: 25px;
     font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1;
     white-space: nowrap;
 }
 
@@ -60,6 +62,16 @@
     border: none;
     background: none;
     font-size: 21px;
+}
+
+.nav-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: #222222;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .nav-wishlist {
@@ -350,6 +362,10 @@
     z-index: 1000;
 }
 
+.notification-dropdown[hidden] {
+    display: none;
+}
+
 .notification-header {
     display: flex;
     justify-content: space-between;
@@ -366,6 +382,68 @@
 .notification-header span {
     font-size: 12px;
     color: #888888;
+}
+
+.notification-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 13px 3px;
+    border-bottom: 1px solid #eeeeee;
+    text-decoration: none;
+}
+
+.notification-item:last-child {
+    border-bottom: 0;
+}
+
+.notification-item:hover .notification-item-copy strong {
+    color: #f47721;
+}
+
+.notification-item-icon {
+    display: flex;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff2e9;
+    font-size: 16px;
+}
+
+.notification-item-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.notification-item-copy strong {
+    color: #333333;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.notification-item-copy small {
+    color: #888888;
+    font-size: 11px;
+}
+
+.notification-unread {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    margin-top: 5px;
+    border-radius: 50%;
+    background: #f47721;
 }
 
 .notification-empty {
@@ -403,21 +481,31 @@
 
 .nav-profile-button {
     display: flex;
+    width: 40px;
+    height: 40px;
     align-items: center;
     justify-content: center;
-    gap: 7px;
-    padding: 5px 8px;
-    border: 1px solid #e5e5e5;
-    border-radius: 30px;
-    background: #ffffff;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
     cursor: pointer;
     transition: 0.2s ease;
 }
 
 .nav-profile-button:hover,
 .nav-profile-button[aria-expanded="true"] {
-    border-color: #f47721;
-    background: #fff7f1;
+    background: #fff0e5;
+}
+
+.nav-profile-button svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: #333333;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .nav-profile-avatar {

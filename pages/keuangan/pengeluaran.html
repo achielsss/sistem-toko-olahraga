@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengeluaran - OLAHRAGA</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/keuangan.css">
+</head>
+<body>
+    <div class="finance-layout">
+        <aside class="finance-sidebar">
+            <div class="finance-logo">OLAHRAGA</div>
+            <div class="finance-role">PIHAK KEUANGAN</div>
+            <nav class="finance-nav" aria-label="Navigasi keuangan">
+                <a href="laba-rugi.html">Laba Rugi</a>
+                <a href="pemasukan.html">Pemasukan</a>
+                <a class="active" href="pengeluaran.html" aria-current="page">Pengeluaran</a>
+            </nav>
+            <a class="finance-logout" href="../../index.html">Keluar</a>
+        </aside>
+
+        <main class="finance-main">
+            <header class="finance-topbar">
+                <h1>Pengeluaran</h1>
+                <div class="finance-user">Nama User <span>• Pihak Keuangan</span></div>
+            </header>
+
+            <section class="finance-content">
+                <div class="finance-summary-grid">
+                    <article class="finance-summary-card"><span>Total pengeluaran</span><strong>Rp950.000</strong></article>
+                    <article class="finance-summary-card"><span>Jumlah catatan</span><strong>3</strong></article>
+                </div>
+
+                <div class="finance-entry-grid">
+                    <section>
+                        <h2 class="finance-section-title">INPUT PENGELUARAN</h2>
+                        <form class="finance-form">
+                            <div class="finance-field">
+                                <label for="tanggalPengeluaran">Tanggal</label>
+                                <input id="tanggalPengeluaran" name="tanggal" type="text" placeholder="dd/mm/yyyy" inputmode="numeric" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}" required>
+                            </div>
+                            <div class="finance-field">
+                                <label for="keteranganPengeluaran">Keterangan</label>
+                                <input id="keteranganPengeluaran" name="keterangan" type="text" placeholder="Listrik, kemasan, dll." required>
+                            </div>
+                            <div class="finance-field">
+                                <label for="jumlahPengeluaran">Jumlah</label>
+                                <div class="finance-amount"><span>Rp</span><input id="jumlahPengeluaran" name="jumlah" type="number" min="1" placeholder="0" required></div>
+                            </div>
+                            <button class="finance-submit" type="button">SIMPAN PENGELUARAN</button>
+                        </form>
+                    </section>
+
+                    <section>
+                        <h2 class="finance-section-title">RIWAYAT PENGELUARAN</h2>
+                        <div class="finance-table-wrap">
+                            <table class="finance-table">
+                                <thead>
+                                    <tr><th>Tanggal</th><th>Keterangan</th><th>Jumlah</th><th>Petugas</th><th>Aksi</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>18/12</td><td>Listrik</td><td>Rp500.000</td><td>Keuangan1</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>17/12</td><td>Kemasan</td><td>Rp150.000</td><td>Keuangan1</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>15/12</td><td>Operasional lain</td><td>Rp300.000</td><td>Keuangan1</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <footer class="finance-footer">FR-21 | Pihak Keuangan</footer>
+        </main>
+    </div>
+</body>
+</html>

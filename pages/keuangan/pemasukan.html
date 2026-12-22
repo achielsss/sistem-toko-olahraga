@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemasukan - OLAHRAGA</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/keuangan.css">
+</head>
+<body>
+    <div class="finance-layout">
+        <aside class="finance-sidebar">
+            <div class="finance-logo">OLAHRAGA</div>
+            <div class="finance-role">PIHAK KEUANGAN</div>
+            <nav class="finance-nav" aria-label="Navigasi keuangan">
+                <a href="laba-rugi.html">Laba Rugi</a>
+                <a class="active" href="pemasukan.html" aria-current="page">Pemasukan</a>
+                <a href="pengeluaran.html">Pengeluaran</a>
+            </nav>
+            <a class="finance-logout" href="../../index.html">Keluar</a>
+        </aside>
+
+        <main class="finance-main">
+            <header class="finance-topbar">
+                <h1>Pemasukan</h1>
+                <div class="finance-user">Nama User <span>• Pihak Keuangan</span></div>
+            </header>
+
+            <section class="finance-content">
+                <div class="finance-summary-grid">
+                    <article class="finance-summary-card"><span>Total pemasukan</span><strong>Rp6.106.000</strong></article>
+                    <article class="finance-summary-card"><span>Jumlah catatan</span><strong>6</strong></article>
+                </div>
+
+                <div class="finance-entry-grid">
+                    <section>
+                        <h2 class="finance-section-title">INPUT PEMASUKAN</h2>
+                        <form class="finance-form">
+                            <div class="finance-field">
+                                <label for="tanggalPemasukan">Tanggal</label>
+                                <input id="tanggalPemasukan" name="tanggal" type="text" placeholder="dd/mm/yyyy" inputmode="numeric" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}" required>
+                            </div>
+                            <div class="finance-field">
+                                <label for="idTransaksi">ID Transaksi (opsional)</label>
+                                <input id="idTransaksi" name="idTransaksi" type="text" placeholder="INV-xxxx / TRX-xxxx">
+                            </div>
+                            <div class="finance-field">
+                                <label for="keteranganPemasukan">Keterangan</label>
+                                <input id="keteranganPemasukan" name="keterangan" type="text" placeholder="Keterangan" required>
+                            </div>
+                            <div class="finance-field">
+                                <label for="jumlahPemasukan">Jumlah</label>
+                                <div class="finance-amount"><span>Rp</span><input id="jumlahPemasukan" name="jumlah" type="number" min="1" placeholder="0" required></div>
+                            </div>
+                            <button class="finance-submit" type="button">SIMPAN PEMASUKAN</button>
+                        </form>
+                    </section>
+
+                    <section>
+                        <h2 class="finance-section-title">RIWAYAT PEMASUKAN</h2>
+                        <div class="finance-table-wrap">
+                            <table class="finance-table">
+                                <thead>
+                                    <tr><th>Tanggal</th><th>ID Transaksi</th><th>Keterangan</th><th>Jumlah</th><th>Aksi</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>19/12</td><td>INV-0001</td><td>Penjualan online</td><td>Rp998.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>19/12</td><td>TRX-0102</td><td>Penjualan offline</td><td>Rp868.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>18/12</td><td>TRX-0100</td><td>Penjualan offline</td><td>Rp770.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>17/12</td><td>INV-0003</td><td>Penjualan online</td><td>Rp1.320.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>16/12</td><td>INV-0002</td><td>Penjualan online</td><td>Rp850.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                    <tr><td>15/12</td><td>TRX-0098</td><td>Penjualan offline</td><td>Rp1.200.000</td><td><button class="finance-edit" type="button">Ubah</button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <footer class="finance-footer">FR-21 | Pihak Keuangan</footer>
+        </main>
+    </div>
+</body>
+</html>

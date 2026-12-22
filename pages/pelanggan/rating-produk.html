@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rating Produk - SportStore</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/account-sidebar.css">
+    <link rel="stylesheet" href="../../css/rating-produk.css">
+    <script src="notifikasi.js" defer></script>
+</head>
+<body>
+    <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
+    <div class="container">
+        <header class="navbar">
+            <a href="beranda.html" class="logo">OLAHRAGA</a>
+            <nav class="nav-links" aria-label="Navigasi utama">
+                <a href="beranda.html">HOME</a>
+                <a href="katalog.html">SHOP</a>
+                <a href="katalog.html?category=Footwear">MEN</a>
+                <a href="katalog.html?category=Apparel">WOMEN</a>
+                <a href="katalog.html?category=Fitness">SPORTS</a>
+                <a href="katalog.html?promo=true">SALE / PROMO</a>
+            </nav>
+            <div class="nav-actions">
+                <input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk">
+                <a href="favorit.html" class="nav-wishlist">WISHLIST</a>
+                <a href="keranjang.html" class="nav-icon" aria-label="Keranjang">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H5"></path></svg>
+                </a>
+                <button type="button" class="nav-notification-button" id="notificationButton" aria-label="Notifikasi" aria-expanded="false" aria-controls="notificationDropdown">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
+                    <span class="notification-dot" aria-hidden="true"></span>
+                </button>
+                <div class="notification-dropdown" id="notificationDropdown" role="region" aria-label="Daftar notifikasi" hidden>
+                    <div class="notification-header"><strong>Notifikasi</strong><span>2 belum dibaca</span></div>
+                    <div class="notification-list">
+                        <a href="riwayat-pesanan.html" class="notification-item">
+                            <span class="notification-item-icon" aria-hidden="true">📦</span>
+                            <span class="notification-item-copy"><strong>Pesanan menunggu pembayaran</strong><small>INV-2026-0142 · Hari ini</small></span>
+                            <span class="notification-unread" aria-label="Belum dibaca"></span>
+                        </a>
+                        <a href="katalog.html?promo=true" class="notification-item">
+                            <span class="notification-item-icon" aria-hidden="true">🏷️</span>
+                            <span class="notification-item-copy"><strong>Promo Akhir Tahun sudah dimulai</strong><small>Nikmati penawaran pilihan · Hari ini</small></span>
+                            <span class="notification-unread" aria-label="Belum dibaca"></span>
+                        </a>
+                    </div>
+                </div>
+                <a href="profil.html" class="nav-profile-button" aria-label="Profil pelanggan">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M5 21a7 7 0 0 1 14 0"></path></svg>
+                </a>
+            </div>
+        </header>
+    </div>
+
+    <main class="account-page">
+        <div class="account-heading">
+            <p class="breadcrumb">Beranda / My Account</p>
+            <h1>MY ACCOUNT</h1>
+        </div>
+        <div class="account-layout">
+            <aside class="account-sidebar">
+                <h3>MY ACCOUNT</h3>
+                <nav class="account-menu" aria-label="Menu akun">
+                    <a href="profil.html" class="account-menu-link"><span>○</span> Profil &amp; Alamat</a>
+                    <a href="riwayat-pesanan.html" class="account-menu-link"><span>○</span> Pesanan Saya</a>
+                    <a href="favorit.html" class="account-menu-link"><span>○</span> Favorit</a>
+                    <a href="rating-produk.html" class="account-menu-link active" aria-current="page"><span>●</span> Rating Produk</a>
+                    <a href="../../index.html" class="account-menu-link signout-link"><span>○</span> Sign In</a>
+                </nav>
+            </aside>
+
+            <section class="account-content rating-content">
+                <div class="rating-heading">
+                    <h2>BERI PENILAIAN</h2>
+                    <p>Bagikan pengalaman Anda setelah menggunakan produk.</p>
+                </div>
+                <div class="rating-grid">
+                    <form class="rating-form">
+                        <div class="rating-field">
+                            <label for="ratingProduct">Produk</label>
+                            <select id="ratingProduct" name="product" required>
+                                <option value="P001" data-icon="👟" data-price="Rp719.000" data-normal-price="Harga normal Rp799.000">Everyday Running Shoes</option>
+                                <option value="P004" data-icon="⚽" data-price="Rp320.000" data-normal-price="">Soccer Ball Size 5</option>
+                            </select>
+                        </div>
+                        <fieldset class="rating-field">
+                            <legend>Nilai</legend>
+                            <div class="rating-stars" role="radiogroup" aria-label="Pilih nilai dari satu sampai lima bintang">
+                                <input type="radio" name="rating" id="rating-5" value="5" required>
+                                <label for="rating-5" aria-label="5 bintang">★</label>
+                                <input type="radio" name="rating" id="rating-4" value="4">
+                                <label for="rating-4" aria-label="4 bintang">★</label>
+                                <input type="radio" name="rating" id="rating-3" value="3">
+                                <label for="rating-3" aria-label="3 bintang">★</label>
+                                <input type="radio" name="rating" id="rating-2" value="2">
+                                <label for="rating-2" aria-label="2 bintang">★</label>
+                                <input type="radio" name="rating" id="rating-1" value="1">
+                                <label for="rating-1" aria-label="1 bintang">★</label>
+                            </div>
+                        </fieldset>
+                        <div class="rating-field">
+                            <label for="ratingReview">Ulasan</label>
+                            <textarea id="ratingReview" name="review" rows="5" placeholder="Ceritakan kualitas dan pengalaman Anda menggunakan produk ini..." required></textarea>
+                        </div>
+                        <button class="rating-submit" type="button">KIRIM PENILAIAN</button>
+                    </form>
+
+                    <aside class="rated-product">
+                        <h3>PRODUK YANG DIPILIH</h3>
+                        <div class="rated-product-image" aria-hidden="true">👟</div>
+                        <h4 class="rated-product-name">Everyday Running Shoes</h4>
+                        <p><strong class="rated-product-price">Rp719.000</strong> <span class="rated-product-normal-price">Harga normal Rp799.000</span></p>
+                        <div class="rating-note">Penilaian hanya tersedia untuk produk yang sudah Anda beli.</div>
+                    </aside>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
+    <script src="rating-produk.js"></script>
+</body>
+</html>

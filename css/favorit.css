@@ -1,18 +1,19 @@
 
-.wishlist-container {
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 0 25px;
+.wishlist-content {
+    min-width: 0;
 }
 
-.wishlist-container h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
+.wishlist-content h2 {
+    margin: 0 0 8px;
+    color: #202020;
+    font-size: 18px;
+    font-weight: 800;
 }
 
 .wishlist-description {
-    color: #777;
-    margin-bottom: 35px;
+    margin-bottom: 24px;
+    color: #888;
+    font-size: 13px;
 }
 
 .wishlist-grid {

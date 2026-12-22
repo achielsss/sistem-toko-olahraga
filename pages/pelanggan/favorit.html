@@ -9,42 +9,80 @@
     <link rel="stylesheet" href="../../css/components.css">
     <link rel="stylesheet" href="../../css/favorit.css">
     <link rel="stylesheet" href="../../css/account-sidebar.css">
+    <script src="notifikasi.js" defer></script>
 </head>
 <body>
     <div class="announcement-bar">FREE SHIPPING FOR ORDERS OVER Rp500.000</div>
     <div class="container"><header class="navbar">
         <a href="beranda.html" class="logo">OLAHRAGA</a>
         <nav class="nav-links" aria-label="Navigasi utama"><a href="beranda.html">HOME</a><a href="katalog.html">SHOP</a><a href="katalog.html?category=Footwear">MEN</a><a href="katalog.html?category=Apparel">WOMEN</a><a href="katalog.html?category=Fitness">SPORTS</a><a href="katalog.html?promo=true">SALE / PROMO</a></nav>
-        <div class="nav-actions"><input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk"><a href="favorit.html" class="nav-wishlist">WISHLIST</a><a href="keranjang.html" class="nav-icon" aria-label="Keranjang">🛒</a><a href="profil.html" class="nav-profile-button">Nadia ⌄</a></div>
-    </header></div>
-    <main class="wishlist-container account-layout">
-        <aside class="account-sidebar">
-            <a href="profil.html" class="sidebar-link"><span>○</span> Profil &amp; Alamat</a>
-            <a href="riwayat-pesanan.html" class="sidebar-link"><span>○</span> Pesanan Saya</a>
-            <a href="favorit.html" class="sidebar-link active"><span>●</span> Favorit</a>
-            <a href="riwayat-pesanan.html" class="sidebar-link"><span>○</span> Retur &amp; Aduan</a>
-            <a href="../../index.html" class="sidebar-link sidebar-logout"><span>○</span> Sign In</a>
-        </aside>
-        <section class="wishlist-content">
-            <h1>MY WISHLIST</h1>
-            <p class="wishlist-description">Your favorite sports products in one place.</p>
-            <div class="wishlist-grid">
-                <article class="wishlist-card">
-                    <div class="wishlist-image">👟</div>
-                    <div class="wishlist-info"><h3>Everyday Running Shoes</h3><div class="wishlist-price">Rp719.000</div>
-                        <div class="wishlist-actions"><a href="detail-produk.html?id=P001" class="wishlist-detail">VIEW DETAILS</a><button type="button" class="wishlist-cart">ADD TO CART</button></div>
-                        <button type="button" class="wishlist-remove">REMOVE FROM WISHLIST</button>
-                    </div>
-                </article>
-                <article class="wishlist-card">
-                    <div class="wishlist-image">🏸</div>
-                    <div class="wishlist-info"><h3>Badminton Racket</h3><div class="wishlist-price">Rp550.000</div>
-                        <div class="wishlist-actions"><a href="detail-produk.html?id=P003" class="wishlist-detail">VIEW DETAILS</a><button type="button" class="wishlist-cart">ADD TO CART</button></div>
-                        <button type="button" class="wishlist-remove">REMOVE FROM WISHLIST</button>
-                    </div>
-                </article>
+        <div class="nav-actions">
+            <input class="search-input" type="search" placeholder="Search products..." aria-label="Cari produk">
+            <a href="favorit.html" class="nav-wishlist">WISHLIST</a>
+            <a href="keranjang.html" class="nav-icon" aria-label="Keranjang">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H5"></path></svg>
+            </a>
+            <button type="button" class="nav-notification-button" id="notificationButton" aria-label="Notifikasi" aria-expanded="false" aria-controls="notificationDropdown">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
+                <span class="notification-dot" aria-hidden="true"></span>
+            </button>
+            <div class="notification-dropdown" id="notificationDropdown" role="region" aria-label="Daftar notifikasi" hidden>
+                <div class="notification-header"><strong>Notifikasi</strong><span>2 belum dibaca</span></div>
+                <div class="notification-list">
+                    <a href="riwayat-pesanan.html" class="notification-item">
+                        <span class="notification-item-icon" aria-hidden="true">📦</span>
+                        <span class="notification-item-copy"><strong>Pesanan menunggu pembayaran</strong><small>INV-2026-0142 · Hari ini</small></span>
+                        <span class="notification-unread" aria-label="Belum dibaca"></span>
+                    </a>
+                    <a href="katalog.html?promo=true" class="notification-item">
+                        <span class="notification-item-icon" aria-hidden="true">🏷️</span>
+                        <span class="notification-item-copy"><strong>Promo Akhir Tahun sudah dimulai</strong><small>Nikmati penawaran pilihan · Hari ini</small></span>
+                        <span class="notification-unread" aria-label="Belum dibaca"></span>
+                    </a>
+                </div>
             </div>
-        </section>
+            <a href="profil.html" class="nav-profile-button" aria-label="Profil pelanggan">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M5 21a7 7 0 0 1 14 0"></path></svg>
+            </a>
+        </div>
+    </header></div>
+    <main class="account-page">
+        <div class="account-heading">
+            <p class="breadcrumb">Beranda / My Account</p>
+            <h1>MY ACCOUNT</h1>
+        </div>
+        <div class="account-layout">
+            <aside class="account-sidebar">
+                <h3>MY ACCOUNT</h3>
+                <nav class="account-menu" aria-label="Menu akun">
+                    <a href="profil.html" class="account-menu-link"><span>○</span> Profil &amp; Alamat</a>
+                    <a href="riwayat-pesanan.html" class="account-menu-link"><span>○</span> Pesanan Saya</a>
+                    <a href="favorit.html" class="account-menu-link active" aria-current="page"><span>●</span> Favorit</a>
+                    <a href="rating-produk.html" class="account-menu-link"><span>○</span> Rating Produk</a>
+                    <a href="../../index.html" class="account-menu-link signout-link"><span>○</span> Sign In</a>
+                </nav>
+            </aside>
+            <section class="wishlist-content">
+                <h2>MY WISHLIST</h2>
+                <p class="wishlist-description">Your favorite sports products in one place.</p>
+                <div class="wishlist-grid">
+                    <article class="wishlist-card">
+                        <div class="wishlist-image">👟</div>
+                        <div class="wishlist-info"><h3>Everyday Running Shoes</h3><div class="wishlist-price">Rp719.000</div>
+                            <div class="wishlist-actions"><a href="detail-produk.html?id=P001" class="wishlist-detail">VIEW DETAILS</a><button type="button" class="wishlist-cart">ADD TO CART</button></div>
+                            <button type="button" class="wishlist-remove">REMOVE FROM WISHLIST</button>
+                        </div>
+                    </article>
+                    <article class="wishlist-card">
+                        <div class="wishlist-image">🏸</div>
+                        <div class="wishlist-info"><h3>Badminton Racket</h3><div class="wishlist-price">Rp550.000</div>
+                            <div class="wishlist-actions"><a href="detail-produk.html?id=P003" class="wishlist-detail">VIEW DETAILS</a><button type="button" class="wishlist-cart">ADD TO CART</button></div>
+                            <button type="button" class="wishlist-remove">REMOVE FROM WISHLIST</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
     </main>
     <footer class="container"><div class="footer"><p>&copy; 2026 OLAHRAGA. All Rights Reserved.</p></div></footer>
 </body>

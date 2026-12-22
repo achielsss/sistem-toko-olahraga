@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Laba Rugi - OLAHRAGA</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/keuangan.css">
+</head>
+<body>
+    <div class="finance-layout">
+        <aside class="finance-sidebar">
+            <div class="finance-logo">OLAHRAGA</div>
+            <div class="finance-role">PIHAK KEUANGAN</div>
+            <nav class="finance-nav" aria-label="Navigasi keuangan">
+                <a class="active" href="laba-rugi.html" aria-current="page">Laba Rugi</a>
+                <a href="pemasukan.html">Pemasukan</a>
+                <a href="pengeluaran.html">Pengeluaran</a>
+            </nav>
+            <a class="finance-logout" href="../../index.html">Keluar</a>
+        </aside>
+
+        <main class="finance-main">
+            <header class="finance-topbar">
+                <h1>Laporan Laba Rugi</h1>
+                <div class="finance-user">Nama User <span>• Pihak Keuangan</span></div>
+            </header>
+
+            <section class="finance-content">
+                <div class="finance-toolbar" aria-label="Filter dan ekspor laporan">
+                    <div class="finance-period-tabs" aria-label="Periode laporan">
+                        <button class="finance-period-button" type="button" aria-pressed="false">Harian</button>
+                        <button class="finance-period-button active" type="button" aria-pressed="true">Mingguan</button>
+                        <button class="finance-period-button" type="button" aria-pressed="false">Bulanan</button>
+                    </div>
+                    <span class="finance-period-label">Periode: 15/12/2026 – 19/12/2026</span>
+                    <button class="finance-export" type="button">EXPORT PDF</button>
+                    <button class="finance-export" type="button">EXPORT EXCEL</button>
+                </div>
+
+                <div class="finance-report-grid">
+                    <div class="finance-report-main">
+                        <div class="finance-table-wrap">
+                            <table class="finance-table finance-report-table">
+                                <thead>
+                                    <tr><th>Keterangan</th><th>Jumlah</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="finance-group-row"><td>PENDAPATAN</td><td></td></tr>
+                                    <tr><td>Penjualan online</td><td>Rp3.420.000</td></tr>
+                                    <tr><td>Penjualan offline</td><td>Rp2.686.000</td></tr>
+                                    <tr class="finance-total-row"><td>Total pendapatan</td><td>Rp6.106.000</td></tr>
+                                    <tr class="finance-group-row"><td>PENGELUARAN</td><td></td></tr>
+                                    <tr><td>Listrik &amp; operasional</td><td>Rp500.000</td></tr>
+                                    <tr><td>Kemasan</td><td>Rp150.000</td></tr>
+                                    <tr><td>Operasional lain</td><td>Rp300.000</td></tr>
+                                    <tr class="finance-total-row"><td>Total pengeluaran</td><td>Rp950.000</td></tr>
+                                    <tr class="finance-total-row"><td>LABA BERSIH</td><td>Rp5.156.000</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="finance-kpi-grid">
+                            <article class="finance-kpi"><span>Total pemasukan</span><strong>Rp6.106.000</strong></article>
+                            <article class="finance-kpi"><span>Total pengeluaran</span><strong>Rp950.000</strong></article>
+                            <article class="finance-kpi"><span>Laba bersih</span><strong>Rp5.156.000</strong></article>
+                        </div>
+                    </div>
+
+                    <section class="finance-chart-card" aria-label="Perbandingan pemasukan, pengeluaran, dan laba">
+                        <h2>PERBANDINGAN</h2>
+                        <div class="finance-chart">
+                            <div class="finance-chart-item">
+                                <span class="finance-chart-value">6,1 jt</span>
+                                <div class="finance-chart-bar income"></div>
+                                <span>Pemasukan</span>
+                            </div>
+                            <div class="finance-chart-item">
+                                <span class="finance-chart-value">0,95 jt</span>
+                                <div class="finance-chart-bar expense"></div>
+                                <span>Pengeluaran</span>
+                            </div>
+                            <div class="finance-chart-item">
+                                <span class="finance-chart-value">5,2 jt</span>
+                                <div class="finance-chart-bar profit"></div>
+                                <span>Laba</span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <footer class="finance-footer">FR-21 | Pihak Keuangan</footer>
+        </main>
+    </div>
+</body>
+</html>

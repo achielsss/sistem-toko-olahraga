@@ -20,11 +20,7 @@
 
             <nav class="sidebar-menu">
                 <a href="stok-mutasi.html" class="menu-link active">
-                    Stok Gudang
-                </a>
-
-                <a href="#formMutasi" class="menu-link">
-                    Catat Mutasi
+                    Stok gudang &amp; Catat Mutasi
                 </a>
             </nav>
 
@@ -60,8 +56,8 @@
                             <div class="form-group">
                                 <label for="produk">Produk</label>
                                 <select id="produk" name="produk" required>
-                                    <option value="">Pilih Produk</option>
-                                    <option>Everyday Running Shoes</option><option>Performance Training Tee</option><option>Badminton Racket</option><option>Soccer Ball Size 5</option><option>Dumbbell Set 10kg</option>
+                                    <option value="">Pilih produk</option>
+                                    <option>Running Shoes</option><option>Training Tee</option><option>Badminton Racket</option><option>Road Bike</option>
                                 </select>
                             </div>
 
@@ -82,12 +78,12 @@
                                     id="jumlah"
                                     name="jumlah"
                                     min="1"
-                                    placeholder="Masukkan jumlah"
+                                    placeholder="0"
                                     required
                                 >
                             </div>
 
-                            <div class="form-group" id="lokasiGroup">
+                            <div class="form-group hidden" id="lokasiGroup">
                                 <label for="lokasi">Lokasi</label>
                                 <input
                                     type="text"
@@ -136,70 +132,74 @@
                         </form>
                     </section>
 
-                    <!-- TABEL STOK GUDANG -->
-                    <section class="panel stock-panel">
+                    <div class="inventory-column">
+                        <!-- TABEL STOK GUDANG -->
+                        <section class="panel stock-panel">
 
-                        <div class="panel-heading">
-                            <h2>STOK GUDANG</h2>
-                        </div>
+                            <div class="panel-heading">
+                                <h2>STOK GUDANG</h2>
+                            </div>
 
-                        <div class="table-wrapper">
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>Produk</th>
-                                        <th>Kategori</th>
-                                        <th>Stok</th>
-                                        <th>Lokasi</th>
-                                    </tr>
-                                </thead>
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Produk</th>
+                                            <th>Kategori</th>
+                                            <th>Stok</th>
+                                            <th>Lokasi</th>
+                                        </tr>
+                                    </thead>
 
-                                <tbody id="stokTable">
-                                    <tr><td>Everyday Running Shoes</td><td>Footwear</td><td>24</td><td>Gudang A</td></tr>
-                                    <tr><td>Performance Training Tee</td><td>Apparel</td><td>30</td><td>Gudang B</td></tr>
-                                    <tr><td>Badminton Racket</td><td>Rackets &amp; Balls</td><td>15</td><td>Gudang A</td></tr>
-                                    <tr><td>Soccer Ball Size 5</td><td>Rackets &amp; Balls</td><td>20</td><td>Gudang C</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
+                                    <tbody id="stokTable">
+                                        <tr><td>Running Shoes</td><td>Sepatu</td><td>24</td><td>Gudang A</td></tr>
+                                        <tr><td>Training Tee</td><td>Pakaian</td><td>40</td><td>Gudang A</td></tr>
+                                        <tr><td>Badminton Racket</td><td>Raket</td><td>12</td><td>Gudang B</td></tr>
+                                        <tr><td>Road Bike</td><td>Sepeda</td><td>5</td><td>Gudang B</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
 
-                    </section>
+                        </section>
+
+                        <!-- RIWAYAT MUTASI -->
+                        <section class="panel history-panel">
+
+                            <div class="panel-heading">
+                                <h2>RIWAYAT MUTASI</h2>
+                            </div>
+
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Tanggal</th>
+                                            <th>Produk</th>
+                                            <th>Jenis</th>
+                                            <th>Jml</th>
+                                            <th>Petugas</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody id="riwayatTable">
+                                        <tr><td>19/12</td><td>Shoes</td><td>Masuk</td><td>+20</td><td>Gudang1</td></tr>
+                                        <tr><td>18/12</td><td>Tee</td><td>Keluar</td><td>-5</td><td>Gudang1</td></tr>
+                                        <tr><td>17/12</td><td>Racket</td><td>Antar lokasi</td><td>3</td><td>Gudang1</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </section>
+                        <p class="stock-note">Stok produk otomatis diperbarui setelah mutasi disimpan.</p>
+                    </div>
 
                 </div>
-
-                <!-- RIWAYAT MUTASI -->
-                <section class="panel history-panel">
-
-                    <div class="panel-heading">
-                        <h2>RIWAYAT MUTASI</h2>
-                    </div>
-
-                    <div class="table-wrapper">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Tanggal</th>
-                                    <th>Produk</th>
-                                    <th>Jenis</th>
-                                    <th>Jml</th>
-                                    <th>Petugas</th>
-                                </tr>
-                            </thead>
-
-                            <tbody id="riwayatTable">
-                                <tr><td>20/12/2026</td><td>Everyday Running Shoes</td><td><span class="mutasi-label mutasi-masuk">Masuk</span></td><td>+12</td><td>Bayu Saputra</td></tr>
-                                <tr><td>19/12/2026</td><td>Badminton Racket</td><td><span class="mutasi-label mutasi-keluar">Keluar</span></td><td>-3</td><td>Bayu Saputra</td></tr>
-                                <tr><td>18/12/2026</td><td>Soccer Ball Size 5</td><td><span class="mutasi-label mutasi-antar">Antar lokasi</span></td><td>5</td><td>Bayu Saputra</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                </section>
 
             </div>
         </main>
 
     </div>
 
+    <script src="stok-mutasi.js"></script>
 </body>
 </html>
