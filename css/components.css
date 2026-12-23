@@ -79,6 +79,27 @@
     font-weight: bold;
 }
 
+.auth-guest-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    font-size: var(--font-xs);
+    font-weight: bold;
+}
+
+.auth-login-link {
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--color-orange);
+    color: var(--color-white);
+}
+
+body:not([data-authenticated="true"]) .auth-user-only,
+body[data-authenticated="true"] .auth-guest-only {
+    display: none !important;
+}
+
 .menu-toggle {
     display: none;
     border: none;
